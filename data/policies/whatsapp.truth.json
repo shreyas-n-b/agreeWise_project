@@ -1,0 +1,82 @@
+{
+  "policy": "whatsapp",
+  "issues": [
+    {
+      "id": "W1",
+      "type": "flag",
+      "category": "sharing",
+      "quote": "Your phone number, profile name and photo, \"about\" information, last seen information, and message receipts are available to anyone who uses our Services, although you can configure your Services settings to manage certain information available to other users, including businesses, with whom you communicate.",
+      "note": "Profile data is visible to anyone by default; privacy depends on the user changing settings."
+    },
+    {
+      "id": "W2",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "You will be notified of such collection, as appropriate.",
+      "note": "Vague notice: 'as appropriate' leaves the company to decide when to tell the user."
+    },
+    {
+      "id": "W3",
+      "type": "flag",
+      "category": "collection",
+      "quote": "We also use your location information for diagnostics and troubleshooting purposes.",
+      "note": "Location data is used beyond the location features the user chose."
+    },
+    {
+      "id": "W4",
+      "type": "flag",
+      "category": "sharing",
+      "quote": "Users, including businesses, with whom you communicate can store or reshare your information (including your phone number or messages) with others on and off our Services.",
+      "note": "Information shared with a contact can be passed on further without the user's control."
+    },
+    {
+      "id": "W5",
+      "type": "flag",
+      "category": "sharing",
+      "quote": "For example, if you use a data backup service integrated with our Services (like iCloud or Google Account), they will receive information you share with them, such as your WhatsApp messages.",
+      "note": "Message content can reach third-party backup providers."
+    },
+    {
+      "id": "W6",
+      "type": "flag",
+      "category": "storage",
+      "quote": "We store information for as long as necessary for the purposes identified in this Privacy Policy, including to provide our Services or for other legitimate purposes, such as complying with legal obligations, enforcing and preventing violations of our Terms, or protecting or defending our rights, property, and users.",
+      "note": "Open-ended retention justified by broad 'legitimate purposes'."
+    },
+    {
+      "id": "W7",
+      "type": "flag",
+      "category": "storage",
+      "quote": "The storage periods are determined on a case-by-case basis that depends on factors like the nature of the information, why it is collected and processed, relevant legal or operational retention needs, and legal obligations.",
+      "note": "No fixed retention periods are given."
+    },
+    {
+      "id": "W8",
+      "type": "flag",
+      "category": "storage",
+      "quote": "Be mindful that if you only delete WhatsApp from your device without using our in-app delete my account feature, your information will be stored with us for a longer period.",
+      "note": "Uninstalling the app does not delete data; retention period unspecified."
+    },
+    {
+      "id": "W9",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "Please remember that when you delete your account, it does not affect your information related to the groups you created or the information other users have relating to you, such as their copy of the messages you sent them.",
+      "note": "Account deletion does not remove all of the user's data."
+    },
+    {
+      "id": "W10",
+      "type": "flag",
+      "category": "storage",
+      "quote": "Please keep in mind that the countries or territories to which your information is transferred may have different privacy laws and protections than what you have in your home country or territory.",
+      "note": "Data may go to any country with weaker protections; the user is only warned."
+    },
+    {
+      "id": "W11",
+      "type": "flag",
+      "category": "collection",
+      "quote": "We collect information about your activity on our Services, like service-related, diagnostic, and performance information.",
+      "note": "Broad activity collection with open-ended wording."
+    }
+  ]
+}

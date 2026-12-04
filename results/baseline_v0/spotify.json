@@ -1,0 +1,47 @@
+{
+  "version": "baseline_v0",
+  "policy": "spotify",
+  "model": "gemini-3.5-flash-lite",
+  "input_tokens": 3447,
+  "output_tokens": 574,
+  "elapsed_seconds": 11.0507,
+  "result": {
+    "summary": "This policy explains how Spotify collects, uses, and shares your personal details like your name, email, and listening habits. Spotify uses your data to run the app, recommend music, and show ads. You have the right to see, fix, or delete your information, but Spotify can sometimes keep your data if they need it for security or legal reasons. Your data might also be sent to other countries, and the app is not meant for young children unless managed by a parent.",
+    "flags": [
+      {
+        "clause_id": null,
+        "clause_quote": "Spotify’s interest in using the data overrides your interest in having it deleted. For example, where we need the data to protect our services from fraud",
+        "category": "user_rights",
+        "risk": "med",
+        "explanation": "Allowing legitimate interests to override a user deletion request creates a broad exception that weakens the right to erasure.",
+        "law_ref": "GDPR Article 17"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "This includes processing of your data in countries whose data protection laws are not considered to be as strong as EU/EEA laws or the laws which apply where you live. For example, they may not give you the same rights over your data.",
+        "category": "storage",
+        "risk": "med",
+        "explanation": "International transfers to jurisdictions with weaker protections pose risks to user data privacy despite safeguards.",
+        "law_ref": "DPDP Act 2023, Section 16"
+      }
+    ],
+    "contradictions": [],
+    "checklist": [
+      {
+        "priority": 1,
+        "item": "Review what profile information and playlists are visible to other users under Section 5.",
+        "clause_quote": "The following personal data is available to other Spotify users: your profile name your profile photo, if you choose to upload one your public playlists"
+      },
+      {
+        "priority": 2,
+        "item": "Check how to download or delete your account data using the account privacy page.",
+        "clause_quote": "To request a copy of your personal data from Spotify, either: use the “Download your data” tool on your Account Privacy page"
+      },
+      {
+        "priority": 3,
+        "item": "Verify settings for tailored advertising and data tracking.",
+        "clause_quote": "use controls on the Spotify Service to switch off or adjust some features which process your personal data"
+      }
+    ]
+  }
+}

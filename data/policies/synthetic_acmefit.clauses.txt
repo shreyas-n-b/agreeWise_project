@@ -1,0 +1,25 @@
+c1 | AcmeFit Privacy Policy | Effective Date: January 15, 2026
+c2 | 1. Introduction | AcmeFit ("AcmeFit", "we", "us", or "our") provides the AcmeFit mobile application and web dashboard to help you track workouts, daily steps, heart rate, and personal fitness goals.
+c3 | 1. Introduction | This Privacy Policy explains how we collect, use, store, and disclose your personal data when you use our services.
+c4 | 1. Introduction | By creating an account or using the AcmeFit app, you agree to the practices described in this policy.
+c5 | 2. Information We Collect and How We Use It | When you register for an AcmeFit account, we collect your name, email address, password hash, age, and basic profile settings.
+c6 | 2. Information We Collect and How We Use It | During workouts, the app records activity metrics such as step counts, distance covered, workout duration, calories burned, and optional GPS route logs that you choose to start.
+c7 | 2. Information We Collect and How We Use It | We use this information to display your fitness history, calculate workout summaries, maintain your account, and troubleshoot technical issues in the app.
+c8 | 2. Information We Collect and How We Use It | We also use strictly necessary session cookies on our web dashboard solely to keep you signed in and remember your unit preferences.
+c9 | 3. Sharing and Third-Party Access | We rely on service providers to host our application and deliver transactional account emails, such as password reset messages.
+c10 | 3. Sharing and Third-Party Access | In addition, we may share your personal data with selected partners for business purposes.
+c11 | 3. Sharing and Third-Party Access | AcmeFit never sells your personal data to third parties.
+c12 | 3. Sharing and Third-Party Access | However, AcmeFit receives payment from advertising partners in return for access to user-level data, including fitness interests and device identifiers, to support targeted promotions.
+c13 | 4. Data Retention and Account Deletion | We retain your account profile and workout records for as long as your account remains active so you can review your fitness progress over time.
+c14 | 4. Data Retention and Account Deletion | If you close your account through the app settings, your personal data is permanently deleted within 30 days of account deletion.
+c15 | 4. Data Retention and Account Deletion | Nevertheless, your activity data is kept indefinitely for analytics even after account deletion to improve our internal trend models.
+c16 | 5. Children and Minimum Age | AcmeFit is designed for general fitness tracking and is intended only for individuals old enough to manage their own workout routines.
+c17 | 5. Children and Minimum Age | The AcmeFit service is strictly for users aged 13 and above, and we do not knowingly collect personal data from children under 13.
+c18 | 6. User Access and Account Controls | You may update your display name and measurement units directly inside your profile settings at any time.
+c19 | 6. User Access and Account Controls | Users may also contact us to request access to their personal data, and we respond to such requests at our sole discretion.
+c20 | 7. Security and Breach Notification | We apply basic administrative procedures to manage internal access to our production systems.
+c21 | 7. Security and Breach Notification | However, AcmeFit does not notify users of data breaches unless its enterprise contracts specifically require such notification.
+c22 | 8. International Data Storage | Our infrastructure uses cloud hosting across multiple regions to keep the service responsive.
+c23 | 8. International Data Storage | Your personal data may be stored and processed on servers located in any country around the world.
+c24 | 9. Policy Updates and Contact Information | We may update this Privacy Policy from time to time to reflect operational or product changes, and we will post the revised policy with an updated effective date inside the app.
+c25 | 9. Policy Updates and Contact Information | If you have questions about this policy, you may contact our support team by email at privacy@acmefit.example or by mail at 400 Oak Avenue, Suite 210, Austin, TX 78701.

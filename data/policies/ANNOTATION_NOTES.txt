@@ -1,0 +1,23 @@
+PRIVACY POLICY DATASET — NOTES FOR ANNOTATION
+
+Files:
+- whatsapp.txt: selected verbatim sections from the WhatsApp policy capture.
+- spotify.txt: selected verbatim sections from the Spotify policy capture.
+
+Both excerpts are intended to be approximately 1,500–2,500 words and retain
+policy wording from the user-supplied source captures. The source URL and
+retrieval date are recorded at the top of each file.
+
+Coverage note:
+- Spotify's selected excerpt includes data collection, sharing, retention,
+  user rights, international transfers, and the section titled "Children".
+- The supplied WhatsApp policy capture (effective January 4, 2021) contains
+  collection, sharing, retention/user controls, and global-transfer material,
+  but it does not contain a children's-privacy section or any occurrence of
+  "child" / "children" in the extracted text. Do not annotate it as if it
+  contains a children's clause. If the assignment requires every policy to
+  cover all six topics individually, replace WhatsApp with a policy that has
+  an explicit children's section before submitting.
+
+The .truth.json annotation files are intentionally not included; your
+teammate said they will prepare those separately.

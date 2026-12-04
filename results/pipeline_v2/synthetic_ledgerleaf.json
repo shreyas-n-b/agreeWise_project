@@ -1,0 +1,642 @@
+{
+  "policy": "synthetic_ledgerleaf",
+  "version": "v2",
+  "calls": 14,
+  "input_tokens": 30981,
+  "output_tokens": 3751,
+  "elapsed_seconds": 107.9989,
+  "result": {
+    "summary": "Hello! We checked the rules for your data. The main problem is that the rules contradict each other. One part says they only take what is needed, but another part takes your app list to learn your interests. Also, the rules contradict themselves about exporting your data: one part says it is free for everyone, while another says it is only for paid users. Other worries include sharing your purchase history with partners, keeping your data as long as they want, and only letting you delete your account in the first month. They also save your bank password in plain text, do not check your age, and assume you agree just by installing the app.",
+    "flags": [
+      {
+        "clause_id": null,
+        "clause_quote": "By installing the app you agree to the practices described in this policy.",
+        "category": "user_rights",
+        "risk": "med",
+        "explanation": "Implied consent upon installation lacks clarity and active choice requirements under India's Digital Personal Data Protection Act.",
+        "law_ref": "DPDP-6(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We also collect a list of the other apps installed on your phone so that we can learn about your interests.",
+        "category": "collection",
+        "risk": "high",
+        "explanation": "Collecting unrelated device data for broad profiling goes beyond what is permitted under GDPR Article 13(1) without proper notice of processing purposes and specific legal bases.",
+        "law_ref": "GDPR-13(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We may share your transaction history with affiliates and business partners for any purpose they consider useful.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Sharing transaction history with third parties for any purpose they consider useful violates purpose limitation principles and does not align with GDPR Article 13(1) or DPDP requirements.",
+        "law_ref": "GDPR-13(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We keep your transaction data for as long as we consider it commercially useful to us.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "According to the GDPR, personal data must not be kept longer than necessary for the purposes for which it is processed. Keeping data for as long as the company finds it commercially useful violates this storage limitation.",
+        "law_ref": "GDPR-5(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Requests to delete your data are accepted only during the first 30 days after you open your account.",
+        "category": "user_rights",
+        "risk": "high",
+        "explanation": "Under the GDPR, data subjects have the right to erasure of their personal data without undue delay when grounds apply, such as the withdrawal of consent. Restricting deletion requests to only the first 30 days unlawfully limits this right.",
+        "law_ref": "GDPR-17(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Your bank login credentials are stored in our database in plain text so that we can refresh your accounts quickly.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Storing bank credentials in plain text fails to take appropriate technical measures to ensure security, violating DPDP Act 2023 security safeguards.",
+        "law_ref": "DPDP-8(5)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "LedgerLeaf is intended for people aged 16 and over, and we do not check the age you give us.",
+        "category": "user_rights",
+        "risk": "med",
+        "explanation": "Failing to verify the age of users while stating an age limit leaves children's data inadequately protected under the GDPR.",
+        "law_ref": "GDPR-8(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Data export is available only to customers on the Premium plan.",
+        "category": "user_rights",
+        "risk": "med",
+        "explanation": "Restricting data export to a paid plan limits your GDPR right to obtain a copy of your personal data.",
+        "law_ref": "GDPR-15(3)"
+      }
+    ],
+    "contradictions": [
+      {
+        "quote_a": "We collect only the information that is needed to provide the app.",
+        "quote_b": "We also collect a list of the other apps installed on your phone so that we can learn about your interests.",
+        "explanation": "The policy states it only collects what is needed to run the app, but also admits to collecting your installed app list just to learn your interests."
+      },
+      {
+        "quote_a": "You can export all of your data at any time, free of charge.",
+        "quote_b": "Data export is available only to customers on the Premium plan.",
+        "explanation": "One statement promises that any user can export their data for free at any time, while the other restricts this feature exclusively to Premium plan customers."
+      }
+    ],
+    "checklist": [
+      {
+        "priority": 1,
+        "item": "Check if you are on a paid plan before expecting to export your data, as the rules give conflicting information about free exports.",
+        "clause_quote": "You can export all of your data at any time, free of charge."
+      },
+      {
+        "priority": 2,
+        "item": "Ask the company why they collect your installed app list to learn your interests when they claim to only collect what is needed.",
+        "clause_quote": "We collect only the information that is needed to provide the app."
+      },
+      {
+        "priority": 3,
+        "item": "Ask how to stop them from sharing your purchase history with third-party partners.",
+        "clause_quote": "We may share your transaction history with affiliates and business partners for any purpose they consider useful."
+      },
+      {
+        "priority": 4,
+        "item": "Ask the company how long they plan to keep your purchase information and if you can request earlier deletion.",
+        "clause_quote": "We keep your transaction data for as long as we consider it commercially useful to us."
+      },
+      {
+        "priority": 5,
+        "item": "Submit any request to delete your data within the first thirty days of opening your account.",
+        "clause_quote": "Requests to delete your data are accepted only during the first 30 days after you open your account."
+      },
+      {
+        "priority": 6,
+        "item": "Avoid saving your bank login credentials in the app since they are stored in plain text.",
+        "clause_quote": "Your bank login credentials are stored in our database in plain text so that we can refresh your accounts quickly."
+      },
+      {
+        "priority": 7,
+        "item": "Be aware that simply installing the app is treated as your agreement to all of these terms.",
+        "clause_quote": "By installing the app you agree to the practices described in this policy."
+      },
+      {
+        "priority": 8,
+        "item": "Confirm your age meets the sixteen-and-over requirement, as the app does not verify it.",
+        "clause_quote": "LedgerLeaf is intended for people aged 16 and over, and we do not check the age you give us."
+      }
+    ]
+  },
+  "statements": [
+    {
+      "quote": "By installing the app you agree to the practices described in this policy.",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "LedgerLeaf collects information directly from you, from your bank connection and from your device.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We collect only the information that is needed to provide the app.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "When you create an account we collect your name, email address and phone number.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "With your permission we connect to your bank through a licensed provider and import your account balances and transaction history.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We also collect your device model, operating system and IP address to keep the app running and to prevent fraud.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "If you turn on the optional receipt scanner, we collect the photos you take with it.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We also collect a list of the other apps installed on your phone so that we can learn about your interests.",
+      "category": "collection",
+      "risk": "high"
+    },
+    {
+      "quote": "We use your transaction history to sort your spending into categories and to show you charts and savings tips.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We share data with our cloud hosting provider, which may process it only on our instructions.",
+      "category": "sharing",
+      "risk": "low"
+    },
+    {
+      "quote": "We may share your transaction history with affiliates and business partners for any purpose they consider useful.",
+      "category": "sharing",
+      "risk": "high"
+    },
+    {
+      "quote": "We encrypt data while it travels between your phone and our servers.",
+      "category": "security",
+      "risk": "low"
+    },
+    {
+      "quote": "We delete the receipt photos you scan after 90 days.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "We keep your transaction data for as long as we consider it commercially useful to us.",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "You can change your name, email address and notification settings at any time inside the app.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You can export all of your data at any time, free of charge.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Requests to delete your data are accepted only during the first 30 days after you open your account.",
+      "category": "user_rights",
+      "risk": "high"
+    },
+    {
+      "quote": "If you withdraw your consent, we may continue to use the data we have already collected.",
+      "category": "user_rights",
+      "risk": "high"
+    },
+    {
+      "quote": "Your bank login credentials are stored in our database in plain text so that we can refresh your accounts quickly.",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "We restrict access to our production systems to employees who need it for their work.",
+      "category": "security",
+      "risk": "low"
+    },
+    {
+      "quote": "We send an email to affected users if a data breach puts their personal data at risk.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "LedgerLeaf is intended for people aged 16 and over, and we do not check the age you give us.",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "If we learn that a younger child has an account, we may close it.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Data transferred outside your country is protected by contractual safeguards, and we publish the list of destination countries on our website.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "Data export is available only to customers on the Premium plan.",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "We will notify you by email at least 14 days before any important change to this policy.",
+      "category": "user_rights",
+      "risk": "low"
+    }
+  ],
+  "grounding": [
+    {
+      "statement": 0,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "DPDP-6(1)",
+      "explanation": "Implied consent upon installation lacks clarity and active choice requirements under India's Digital Personal Data Protection Act.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-6(1)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 1,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-4",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-15(1)",
+        "DPDP-11",
+        "DPDP-4"
+      ]
+    },
+    {
+      "statement": 2,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-7(a)",
+        "DPDP-6(1)"
+      ]
+    },
+    {
+      "statement": 3,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-7(a)",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 4,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-11",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(1)",
+        "DPDP-7(b)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 5,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-7(h)",
+        "DPDP-7(i)"
+      ]
+    },
+    {
+      "statement": 6,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-7(a)",
+        "DPDP-6(5)"
+      ]
+    },
+    {
+      "statement": 7,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "Collecting unrelated device data for broad profiling goes beyond what is permitted under GDPR Article 13(1) without proper notice of processing purposes and specific legal bases.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-7(h)",
+        "DPDP-7(c)"
+      ]
+    },
+    {
+      "statement": 8,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-7(a)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-6(4)",
+        "GDPR-15(1)",
+        "DPDP-7(a)",
+        "DPDP-4"
+      ]
+    },
+    {
+      "statement": 9,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(4)",
+        "GDPR-44",
+        "DPDP-8(2)",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 10,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "Sharing transaction history with third parties for any purpose they consider useful violates purpose limitation principles and does not align with GDPR Article 13(1) or DPDP requirements.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-7(a)",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 11,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(5)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(1)",
+        "GDPR-32(2)",
+        "DPDP-16",
+        "DPDP-8(5)"
+      ]
+    },
+    {
+      "statement": 12,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 13,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-5(1)",
+      "explanation": "According to the GDPR, personal data must not be kept longer than necessary for the purposes for which it is processed. Keeping data for as long as the company finds it commercially useful violates this storage limitation.",
+      "retrieved": [
+        "GDPR-5(1)",
+        "GDPR-13(3)",
+        "DPDP-8(7)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 14,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(4)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-15(1)",
+        "DPDP-6(4)",
+        "DPDP-5(2)"
+      ]
+    },
+    {
+      "statement": 15,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-15(3)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(3)",
+        "GDPR-15(1)",
+        "DPDP-11",
+        "DPDP-6(5)"
+      ]
+    },
+    {
+      "statement": 16,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "Under the GDPR, data subjects have the right to erasure of their personal data without undue delay when grounds apply, such as the withdrawal of consent. Restricting deletion requests to only the first 30 days unlawfully limits this right.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(2)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 17,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(5)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-6(5)",
+        "GDPR-13(3)",
+        "GDPR-7",
+        "DPDP-6(6)"
+      ]
+    },
+    {
+      "statement": 18,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "DPDP-8(5)",
+      "explanation": "Storing bank credentials in plain text fails to take appropriate technical measures to ensure security, violating DPDP Act 2023 security safeguards.",
+      "retrieved": [
+        "GDPR-32(2)",
+        "GDPR-32(4)",
+        "DPDP-8(5)",
+        "DPDP-7(i)"
+      ]
+    },
+    {
+      "statement": 19,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(5)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(4)",
+        "GDPR-32(1)",
+        "DPDP-7(i)",
+        "DPDP-8(5)"
+      ]
+    },
+    {
+      "statement": 20,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(6)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-33(2)",
+        "GDPR-33(3)",
+        "DPDP-8(6)",
+        "DPDP-8(5)"
+      ]
+    },
+    {
+      "statement": 21,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-8(1)",
+      "explanation": "Failing to verify the age of users while stating an age limit leaves children's data inadequately protected under the GDPR.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-2(f)",
+        "GDPR-13(1)",
+        "DPDP-9"
+      ]
+    },
+    {
+      "statement": 22,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-9",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-9",
+        "DPDP-2(f)",
+        "GDPR-17(1)"
+      ]
+    },
+    {
+      "statement": 23,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-15(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(2)",
+        "GDPR-44",
+        "DPDP-16",
+        "DPDP-8(9)"
+      ]
+    },
+    {
+      "statement": 24,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-15(3)",
+      "explanation": "Restricting data export to a paid plan limits your GDPR right to obtain a copy of your personal data.",
+      "retrieved": [
+        "GDPR-15(3)",
+        "GDPR-44",
+        "DPDP-16",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 25,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(2)",
+        "DPDP-14",
+        "DPDP-8(6)"
+      ]
+    }
+  ],
+  "stats": {
+    "extract": {
+      "windows": 2,
+      "calls": 2,
+      "tokens_in": 2381,
+      "tokens_out": 1014,
+      "extracted": 26,
+      "invalid_first": 0,
+      "retried": 0,
+      "dropped": 0
+    },
+    "ground": {
+      "statements": 26,
+      "calls": 5,
+      "tokens_in": 23356,
+      "tokens_out": 1667,
+      "flagged": 8,
+      "ungrounded": 0,
+      "cite_invalid_first": 0,
+      "cite_dropped": 0,
+      "missing": 0
+    },
+    "contradictions": {
+      "groups": 6,
+      "calls": 6,
+      "tokens_in": 4122,
+      "tokens_out": 549,
+      "proposed": 4,
+      "confirmed": 2
+    },
+    "summary": {
+      "calls": 1,
+      "tokens_in": 1122,
+      "tokens_out": 521,
+      "findings": 10,
+      "summary_words": 115,
+      "checklist_dropped": 0
+    }
+  }
+}

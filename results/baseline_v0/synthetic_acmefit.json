@@ -1,0 +1,82 @@
+{
+  "version": "baseline_v0",
+  "policy": "synthetic_acmefit",
+  "model": "gemini-3.5-flash-lite",
+  "input_tokens": 1102,
+  "output_tokens": 1122,
+  "elapsed_seconds": 0.0776,
+  "result": {
+    "summary": "This app tracks your workouts, steps, and location. It keeps your data secret from buyers, but shares your fitness interests with advertisers so they can show you targeted ads. If you delete your account, they keep your workout info forever to study trends. They also get to choose whether or not to show you your own data when you ask, and they will not tell you if your information gets stolen in a hack unless forced by a business contract. The app is only for people 13 and older.",
+    "flags": [
+      {
+        "clause_id": "3",
+        "clause_quote": "In addition, we may share your personal data with selected partners for business purposes.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "The policy shares personal data with unspecified partners for vague business purposes without obtaining clear, specific consent.",
+        "law_ref": "DPDP Act 2023, Section 6; GDPR Article 6"
+      },
+      {
+        "clause_id": "3",
+        "clause_quote": "However, AcmeFit receives payment from advertising partners in return for access to user-level data, including fitness interests and device identifiers, to support targeted promotions.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Sharing user-level data with advertisers in exchange for payment constitutes selling or monetizing user data without explicit opt-in consent.",
+        "law_ref": "DPDP Act 2023, Section 6; GDPR Article 6"
+      },
+      {
+        "clause_id": "4",
+        "clause_quote": "Nevertheless, your activity data is kept indefinitely for analytics even after account deletion to improve our internal trend models.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Retaining activity data indefinitely for analytics after a user deletes their account violates data minimization and storage limitation principles.",
+        "law_ref": "DPDP Act 2023, Section 8(7); GDPR Article 5(1)(e)"
+      },
+      {
+        "clause_id": "6",
+        "clause_quote": "Users may also contact us to request access to their personal data, and we respond to such requests at our sole discretion.",
+        "category": "user_rights",
+        "risk": "high",
+        "explanation": "Providing access to personal data at the company's sole discretion violates the statutory right of access granted to users.",
+        "law_ref": "DPDP Act 2023, Section 11; GDPR Article 15"
+      },
+      {
+        "clause_id": "7",
+        "clause_quote": "However, AcmeFit does not notify users of data breaches unless its enterprise contracts specifically require such notification.",
+        "category": "security",
+        "risk": "high",
+        "explanation": "Failing to notify users of a data breach unless contractually mandated violates mandatory data breach notification requirements.",
+        "law_ref": "DPDP Act 2023, Section 8(6); GDPR Article 34"
+      }
+    ],
+    "contradictions": [
+      {
+        "quote_a": "If you close your account through the app settings, your personal data is permanently deleted within 30 days of account deletion.",
+        "quote_b": "Nevertheless, your activity data is kept indefinitely for analytics even after account deletion to improve our internal trend models.",
+        "explanation": "The policy first claims that personal data is permanently deleted within 30 days of account closure, but then contradicts this by stating activity data is kept indefinitely."
+      }
+    ],
+    "checklist": [
+      {
+        "priority": 1,
+        "item": "Verify if you are comfortable with your fitness interests and device identifiers being shared with advertisers for targeted promotions.",
+        "clause_quote": "However, AcmeFit receives payment from advertising partners in return for access to user-level data, including fitness interests and device identifiers, to support targeted promotions."
+      },
+      {
+        "priority": 2,
+        "item": "Note that deleting your account will not remove your activity data, as it is kept indefinitely for analytics.",
+        "clause_quote": "Nevertheless, your activity data is kept indefinitely for analytics even after account deletion to improve our internal trend models."
+      },
+      {
+        "priority": 3,
+        "item": "Be aware that the company claims the right to deny or selectively grant access to your own personal data.",
+        "clause_quote": "Users may also contact us to request access to their personal data, and we respond to such requests at our sole discretion."
+      },
+      {
+        "priority": 4,
+        "item": "Understand that you may not receive a notification if your personal data is compromised in a security breach.",
+        "clause_quote": "However, AcmeFit does not notify users of data breaches unless its enterprise contracts specifically require such notification."
+      }
+    ]
+  }
+}

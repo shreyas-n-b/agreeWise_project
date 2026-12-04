@@ -1,0 +1,115 @@
+c1 | Information We Collect | WhatsApp must receive or collect some information to operate, provide, improve, understand, customize, support, and market our Services, including when you install, access, or use our Services.
+c2 | Information We Collect | The types of information we receive and collect depend on how you use our Services.
+c3 | Information We Collect | We require certain information to deliver our Services and without this we will not be able to provide our Services to you.
+c4 | Information We Collect | For example, you must provide your mobile phone number to create an account to use our Services.
+c5 | Information We Collect | Our Services have optional features which, if used by you, require us to collect additional information to provide such features.
+c6 | Information We Collect | You will be notified of such collection, as appropriate.
+c7 | Information We Collect | If you choose not to provide the information needed to use a feature, you will be unable to use the feature.
+c8 | Information We Collect | For example, you cannot share your location with your contacts if you do not permit us to collect your location data from your device.
+c9 | Information We Collect | Permissions can be managed through your Settings menu on both Android and iOS devices.
+c10 | Your Account Information | You must provide your mobile phone number and basic information (including a profile name of your choice) to create a WhatsApp account.
+c11 | Your Account Information | If you don't provide us with this information, you will not be able to create an account to use our Services.
+c12 | Your Account Information | You can add other information to your account, such as a profile picture and "about" information.
+c13 | Your Messages | We do not retain your messages in the
+c14 | Your Messages | ordinary course
+c15 | Your Messages | of providing our Services to you.
+c16 | Your Messages | Instead, your messages are stored on your device and not typically stored on our servers.
+c17 | Your Messages | Once your messages are delivered, they are deleted from our servers.
+c18 | Your Messages | The following scenarios describe circumstances where we may store your messages in the course of delivering them:
+c19 | Undelivered Messages | If a message cannot be delivered immediately (for example, if the recipient is offline), we keep it in encrypted form on our servers for up to 30 days as we try to deliver it.
+c20 | Undelivered Messages | If a message is still undelivered after 30 days, we delete it.
+c21 | Media Forwarding | When a user forwards media within a message, we store that media temporarily in encrypted form on our servers to aid in more efficient delivery of additional forwards.
+c22 | Media Forwarding | We offer end-to-end encryption for our Services.
+c23 | Media Forwarding | End-to-end encryption means that your messages are encrypted to protect against us and third parties from reading them.
+c24 | Media Forwarding | Learn more about
+c25 | Media Forwarding | end-to-end encryption
+c26 | Media Forwarding | and
+c27 | Media Forwarding | how businesses communicate with you on WhatsApp
+c28 | Your Connections | You can use the contact upload feature and provide us, if permitted by applicable laws, with the phone numbers in your address book on a regular basis, including those of users of our Services and your other contacts.
+c29 | Your Connections | If any of your contacts aren't yet using our Services, we'll manage this information for you in a way that ensures those contacts cannot be identified by us.
+c30 | Your Connections | Learn more about our contact upload feature
+c31 | Your Connections | You can create, join, or get added to groups and broadcast lists, and such groups and lists get associated with your account information.
+c32 | Your Connections | You give your groups a name.
+c33 | Your Connections | You can provide a group profile picture or description.
+c34 | Status Information | You may provide us your status if you choose to include one on your account.
+c35 | Status Information | Learn how to use status on
+c36 | Status Information | , or
+c37 | Transactions And Payments Data | If you use our payments services, or use our Services meant for purchases or other financial transactions, we process additional information about you, including payment account and transaction information.
+c38 | Transactions And Payments Data | Payment account and transaction information includes information needed to complete the transaction (for example, information about your payment method, shipping details and transaction amount).
+c39 | Transactions And Payments Data | If you use our payments services available in your country or territory, our privacy practices are described in the applicable payments privacy policy.
+c40 | Customer Support And Other Communications | When you contact us for customer support or otherwise communicate with us, you may provide us with information related to your use of our Services, including copies of your messages, any other information you deem helpful, and how to contact you (e.g., an email address).
+c41 | Customer Support And Other Communications | For example, you may send us an email with information relating to app performance or other issues.
+c42 | Usage And Log Information | We collect information about your activity on our Services, like service-related, diagnostic, and performance information.
+c43 | Usage And Log Information | This includes information about your activity (including how you use our Services, your Services settings, how you
+c44 | Usage And Log Information | interact with others
+c45 | Usage And Log Information | using our Services (including when you interact with a business), and the time, frequency, and duration of your activities and interactions), log files, and diagnostic, crash, website, and performance logs and reports.
+c46 | Usage And Log Information | This also includes information about when you registered to use our Services; the features you use like our messaging, calling, Status, groups (including group name, group picture, group description), payments or business features; profile photo, "about" information; whether you are online, when you last used our Services (your "last seen"); and when you last updated your "about" information.
+c47 | Device And Connection Information | We collect device and connection-specific information when you install, access, or use our Services.
+c48 | Device And Connection Information | This includes information such as hardware model, operating system information, battery level, signal strength, app version, browser information, mobile network, connection information (including phone number, mobile operator or ISP), language and time zone, IP address, device operations information, and identifiers (including identifiers unique to
+c49 | Meta Company Products | associated with the same device or account).
+c50 | Location Information | We collect and use precise location information from your device with your permission when you choose to use
+c51 | Location Information | location-related features
+c52 | Location Information | , like when you decide to share your location with your contacts or view locations nearby or locations others have shared with you.
+c53 | Location Information | There are certain settings relating to location-related information which you can find in your device settings or the in-app settings, such as location sharing.
+c54 | Location Information | Even if you do not use our location-related features, we use IP addresses and other information like phone number area codes to estimate your general location (e.g., city and country).
+c55 | Location Information | We also use your location information for diagnostics and troubleshooting purposes.
+c56 | Cookies | We use cookies to operate and provide our Services, including to provide our Services that are web-based, improve your experiences, understand how our Services are being used, and customize them.
+c57 | Cookies | For example, we use cookies to provide our Services for web and desktop and other web-based services.
+c58 | Cookies | We may also use cookies to understand which of our Help Center articles are most popular and to show you relevant content related to our Services.
+c59 | Cookies | Additionally, we may use cookies to remember your choices, like your language preferences, to provide a safer experience, and otherwise to customize our Services for you.
+c60 | Cookies | about how we use cookies to provide you our Services.
+c61 | Information You And We Share | You share your information as you use and communicate through our Services, and we share your information to help us operate, provide, improve, understand, customize, support, and market our Services.
+c62 | Information You And We Share | Send Your Information To Those With Whom You Choose To Communicate
+c63 | Information You And We Share | You share your information (including messages) as you use and communicate through our Services.
+c64 | Information Associated With Your Account | Your phone number, profile name and photo, "about" information, last seen information, and message receipts are available to anyone who uses our Services, although you can configure your Services settings to manage certain information available to other users, including businesses, with whom you communicate.
+c65 | Your Contacts And Others | Users, including businesses, with whom you communicate can store or reshare your information (including your phone number or messages) with others on and off our Services.
+c66 | Your Contacts And Others | You can use your Services settings and the "block" feature in our Services to manage who you communicate with on our Services and certain information you share.
+c67 | Businesses On WhatsApp | We offer specific services to businesses such as providing them with metrics regarding their use of our Services.
+c68 | Third-Party Service Providers | We work with third-party service providers and other
+c69 | Meta Companies | to help us operate, provide, improve, understand, customize, support, and market our Services.
+c70 | Meta Companies | We work with these companies to support our Services, such as to provide technical infrastructure, delivery and other systems; market our Services; conduct surveys and research for us; protect the safety, security, and integrity of users and others; and assist with customer service.
+c71 | Meta Companies | When we share information with third-party service providers and other
+c72 | Meta Companies | in this capacity, we require them to use your information on our behalf in accordance with our instructions and terms.
+c73 | Third-Party Services | When you or others use third-party services or other
+c74 | Meta Company Products | that are integrated with our Services, those third-party services may receive information about what you or others share with them.
+c75 | Meta Company Products | For example, if you use a data backup service integrated with our Services (like iCloud or Google Account), they will receive information you share with them, such as your WhatsApp messages.
+c76 | Meta Company Products | If you interact with a third-party service or another
+c77 | Meta Company Product | linked through our Services, such as when you use the in-app player to play content from a third-party platform, information about you, like your IP address and the fact that you are a WhatsApp user, may be provided to such third party or
+c78 | Meta Company Product | Please note that when you use third-party services or other
+c79 | Meta Company Products | , their own terms and privacy policies will govern your use of those services and products.
+c80 | Managing And Retaining Your Information | You can access or port your information using our in-app Request Account Info feature (available under Settings > Account).
+c81 | Managing And Retaining Your Information | For iPhone users, you can learn how to
+c82 | Managing And Retaining Your Information | access
+c83 | Managing And Retaining Your Information | manage
+c84 | Managing And Retaining Your Information | , and
+c85 | Managing And Retaining Your Information | delete
+c86 | Managing And Retaining Your Information | your information through our
+c87 | Managing And Retaining Your Information | iPhone Help Center articles
+c88 | Managing And Retaining Your Information | For Android users, you can learn how to
+c89 | Managing And Retaining Your Information | access
+c90 | Managing And Retaining Your Information | manage
+c91 | Managing And Retaining Your Information | , and
+c92 | Managing And Retaining Your Information | delete
+c93 | Managing And Retaining Your Information | your information through our
+c94 | Android Help Center articles | We store information for as long as necessary for the purposes identified in this Privacy Policy, including to provide our Services or for other legitimate purposes, such as complying with legal obligations, enforcing and preventing violations of our Terms, or protecting or defending our rights, property, and users.
+c95 | Android Help Center articles | The storage periods are determined on a case-by-case basis that depends on factors like the nature of the information, why it is collected and processed, relevant legal or operational retention needs, and legal obligations.
+c96 | Android Help Center articles | If you would like to further manage, change, limit, or delete your information, you can do that through the following tools:
+c97 | Services Settings | You can change your Services settings to manage certain information available to other users.
+c98 | Services Settings | You can manage your contacts, groups, and broadcast lists, or use our "block" feature to manage the users with whom you communicate.
+c99 | Services Settings | Changing Your Mobile Phone Number, Profile Name And Picture, And "About" Information
+c100 | Services Settings | If you change your mobile phone number, you must update it using our in-app change number feature and transfer your account to your new mobile phone number.
+c101 | Services Settings | You can also change your profile name, profile picture, and "about" information at any time.
+c102 | Deleting Your WhatsApp Account | You can delete your WhatsApp account at any time (including if you want to revoke your consent to our use of your information pursuant to applicable law) using our in-app delete my account feature.
+c103 | Deleting Your WhatsApp Account | When you delete your WhatsApp account, your undelivered messages are deleted from our servers as well as any of your other information we no longer need to operate and provide our Services.
+c104 | Deleting Your WhatsApp Account | Deleting your account will, for example, delete your account info and profile photo, delete you from all WhatsApp groups, and delete your WhatsApp message history.
+c105 | Deleting Your WhatsApp Account | Be mindful that if you only delete WhatsApp from your device without using our in-app delete my account feature, your information will be stored with us for a longer period.
+c106 | Deleting Your WhatsApp Account | Please remember that when you delete your account, it does not affect your information related to the groups you created or the information other users have relating to you, such as their copy of the messages you sent them.
+c107 | Deleting Your WhatsApp Account | You can learn more
+c108 | Deleting Your WhatsApp Account | about our data deletion and retention practices and about how to delete your account.
+c109 | Our Global Operations | WhatsApp shares information globally, both internally within the
+c110 | Meta Companies | and externally with our partners and service providers, and with those with whom you communicate around the world, in accordance with this Privacy Policy.
+c111 | Meta Companies | Your information may, for example, be transferred or transmitted to, or stored and processed in, the United States; countries or territories where the
+c112 | Meta Companies' | affiliates and partners, or our service providers are located; or any other country or territory globally where our Services are provided outside of where you live for the purposes as described in this Privacy Policy.
+c113 | Meta Companies' | WhatsApp uses Meta's global infrastructure and data centers, including in the United States.
+c114 | Meta Companies' | These transfers are necessary to provide the global Services set forth in our Terms.
+c115 | Meta Companies' | Please keep in mind that the countries or territories to which your information is transferred may have different privacy laws and protections than what you have in your home country or territory.

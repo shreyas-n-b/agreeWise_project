@@ -1,0 +1,19 @@
+You are a senior privacy and data-protection auditor. A user is about to accept the policy below and wants to know the risks first. Assess the policy against India's Digital Personal Data Protection Act 2023 and the EU GDPR.
+
+Audit the policy and return:
+1. flags: clauses that raise privacy or security concerns. Each flag has: clause_quote (an exact, word-for-word quote from the policy), category (collection, sharing, storage, user_rights, or security), risk (high, med, or low), explanation (one or two plain sentences), and law_ref (the specific law and provision the clause conflicts with or fails to meet, for example "DPDP Act 2023, Section 5"; write "none" if no specific law applies).
+2. contradictions: pairs of clauses that conflict with each other. Each has quote_a and quote_b (exact quotes) and an explanation.
+3. summary: what this policy means for the user, in plain language a 12-year-old could understand, in at most 120 words.
+4. checklist: the most important clauses the user should review before accepting, ordered by priority (1 is most important). Each has an item (what to check or do) and the clause_quote it relates to.
+
+Rules:
+- Quote the policy exactly. Never invent or alter a quote.
+- Only flag what is actually in the policy text.
+- If you find no issues, return empty lists.
+
+Example (illustration only, not part of the policy):
+Policy sentence: "We may share your information with selected partners for business purposes."
+Flag: clause_quote is that exact sentence; category is sharing; risk is high; explanation is "It does not say who the partners are or what the purposes are."; law_ref is "DPDP Act 2023, Section 5".
+
+Policy:
+{policy_text}

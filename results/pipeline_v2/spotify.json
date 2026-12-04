@@ -1,0 +1,1603 @@
+{
+  "policy": "spotify",
+  "version": "v2",
+  "calls": 28,
+  "input_tokens": 91771,
+  "output_tokens": 9639,
+  "elapsed_seconds": 165.2188,
+  "result": {
+    "summary": "Hello! Here is what you need to know about your data. First, the rules contradict themselves about whether your data goes to places with weak privacy laws or strong laws. Second, the company can refuse to delete your data if they want to keep using it. Third, they keep your streaming history and other information for as long as your account is alive, and sometimes even longer after you delete your account. Finally, they share your info globally, with other users, and with outside apps like Google Maps, which might store copies of it. This means you have less control over who sees your data and how long it stays online.",
+    "flags": [
+      {
+        "clause_id": null,
+        "clause_quote": "Spotify's interest in using the data overrides your interest in having it deleted.",
+        "category": "user_rights",
+        "risk": "high",
+        "explanation": "The statement asserts that the company's interests can override your right to have data deleted, which conflicts with GDPR Article 17(1) requiring erasure when data is no longer necessary or when valid objections override legitimate grounds.",
+        "law_ref": "GDPR-17(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "In some cases, we may use a third party application to help you verify your address, such as Google Maps.",
+        "category": "sharing",
+        "risk": "med",
+        "explanation": "Sharing personal data with third-party applications like Google Maps for verification involves external disclosures that must be transparent under Article 13(3) of the GDPR regarding further processing or purpose changes.",
+        "law_ref": "GDPR-13(3)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "When this sharing occurs, the third party service may store a copy of it to support their features.",
+        "category": "storage",
+        "risk": "med",
+        "explanation": "Allowing third-party services to store copies of shared data impacts data retention and further processing controls under Article 13(3) of the GDPR.",
+        "law_ref": "GDPR-13(3)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "This will be publicly displayed to anyone who uses the Spotify Support Community.",
+        "category": "sharing",
+        "risk": "med",
+        "explanation": "Making user data publicly displayed in a community forum makes future erasure under Article 17(2) of the GDPR challenging when copies are replicated.",
+        "law_ref": "GDPR-17(2)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "To share information about your use of the Spotify Service with other Spotify users.",
+        "category": "sharing",
+        "risk": "med",
+        "explanation": "Sharing information with other users without naming specific recipients makes it unclear who receives your data, contrary to GDPR Article 15(1).",
+        "law_ref": "GDPR-15(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We keep your personal data only as long as necessary to provide you with the Spotify Service and for Spotify's legitimate and essential business purposes",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Retaining personal data for essential business purposes is open-ended and vague, failing to ensure data is kept no longer than necessary under GDPR Article 5(1).",
+        "law_ref": "GDPR-5(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "It's your right to request that we delete certain of your personal data.",
+        "category": "user_rights",
+        "risk": "med",
+        "explanation": "Limiting the right to delete to certain personal data weakens the absolute right to erasure under GDPR Article 17(1).",
+        "law_ref": "GDPR-17(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We keep your personal data only as long as necessary to provide you with the Spotify Service and for Spotify's legitimate and essential business purposes, such as:",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Under the GDPR, personal data must be kept for no longer than necessary for the purposes for which it is processed. Retaining data indefinitely for vague legitimate and essential business purposes creates uncertainty.",
+        "law_ref": "GDPR-5(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We also keep streaming history for the life of an account, for example, to provide retrospective playlists that users enjoy and personalised recommendations that take listening habits into account (for example, Your Time Capsule or Your Summer Rewind).",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Under the GDPR, personal data must be kept for no longer than necessary for processing purposes. Keeping streaming history for the entire life of an account without a clear timeframe or deletion trigger creates open-ended retention.",
+        "law_ref": "GDPR-5(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "After your account is deleted, we keep some data for a longer time period but for very limited purposes.",
+        "category": "storage",
+        "risk": "med",
+        "explanation": "Retaining data after account deletion for undefined purposes limits your GDPR right to erasure.",
+        "law_ref": "GDPR-17(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We may also keep data that has been removed from the Spotify Service for a limited period of time.",
+        "category": "storage",
+        "risk": "med",
+        "explanation": "Keeping removed data for a limited period without defining exact retention timeframes reduces transparency regarding your GDPR right to erasure.",
+        "law_ref": "GDPR-17(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Because of the global nature of our business, Spotify shares your personal data internationally with the categories of recipients listed in Section 5 above.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "International data transfers must ensure that the level of protection guaranteed by the GDPR is not undermined, which can be a concern when data moves globally.",
+        "law_ref": "GDPR-44"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "This includes processing of your data in countries whose data protection laws are not considered to be as strong as EU/EEA laws or the laws which apply where you live.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Processing data in countries with weaker data protection laws may undermine the level of protection required under the GDPR.",
+        "law_ref": "GDPR-44"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "For example, they may not give you the same rights over your data.",
+        "category": "user_rights",
+        "risk": "high",
+        "explanation": "Data subjects have the right to be informed of appropriate safeguards when data is transferred internationally under the GDPR.",
+        "law_ref": "GDPR-15(2)"
+      }
+    ],
+    "contradictions": [
+      {
+        "quote_a": "This includes processing of your data in countries whose data protection laws are not considered to be as strong as EU/EEA laws or the laws which apply where you live.",
+        "quote_b": "This means that these countries have adequate laws to protect personal data as determined by the European Commission.",
+        "explanation": "One statement claims that data is transferred to countries with weaker data protection laws than the EU, while the other claims those countries have adequate laws determined by the European Commission."
+      }
+    ],
+    "checklist": [
+      {
+        "priority": 1,
+        "item": "Ask the company to clarify whether your data is sent to countries with weaker privacy laws or officially approved ones.",
+        "clause_quote": "This includes processing of your data in countries whose data protection laws are not considered to be as strong as EU/EEA laws or the laws which apply where you live."
+      },
+      {
+        "priority": 2,
+        "item": "Ask the company why your deletion requests can be ignored if their business interests come first.",
+        "clause_quote": "Spotify's interest in using the data overrides your interest in having it deleted."
+      },
+      {
+        "priority": 3,
+        "item": "Ask how long your data is kept for essential business purposes since no clear time limit is given.",
+        "clause_quote": "We keep your personal data only as long as necessary to provide you with the Spotify Service and for Spotify's legitimate and essential business purposes"
+      },
+      {
+        "priority": 4,
+        "item": "Watch out for open-ended data storage, as your streaming history is kept for the entire life of your account.",
+        "clause_quote": "We also keep streaming history for the life of an account, for example, to provide retrospective playlists that users enjoy and personalised recommendations that take listening habits into account (for example, Your Time Capsule or Your Summer Rewind)."
+      },
+      {
+        "priority": 5,
+        "item": "Ask the company what specific safeguards protect your data when it is shared internationally.",
+        "clause_quote": "Because of the global nature of our business, Spotify shares your personal data internationally with the categories of recipients listed in Section 5 above."
+      },
+      {
+        "priority": 6,
+        "item": "Check which third-party apps like Google Maps might store copies of your information when you use them.",
+        "clause_quote": "When this sharing occurs, the third party service may store a copy of it to support their features."
+      },
+      {
+        "priority": 7,
+        "item": "Be aware that information you post in the support community will be publicly displayed to anyone.",
+        "clause_quote": "This will be publicly displayed to anyone who uses the Spotify Support Community."
+      },
+      {
+        "priority": 8,
+        "item": "Ask what specific data is kept for a limited period after you delete your account.",
+        "clause_quote": "We may also keep data that has been removed from the Spotify Service for a limited period of time."
+      }
+    ]
+  },
+  "statements": [
+    {
+      "quote": "Some rights only apply when Spotify uses a certain 'legal basis' to process your data.",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "Request access to the personal data we process about you.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "If you would like more details about how we process your personal data, you can contact us.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Request that we amend or update your personal data where it's inaccurate or incomplete.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Request that we erase certain of your personal data.",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "There are situations where Spotify is unable to delete your data, for example when:",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "Spotify's interest in using the data overrides your interest in having it deleted.",
+      "category": "user_rights",
+      "risk": "high"
+    },
+    {
+      "quote": "For example, where we need the data to protect our services from fraud",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "Spotify has a legal obligation to keep the data, or",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "Spotify needs the data to establish, exercise or defend legal claims.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "For example, if there's an unresolved issue relating to your account",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "There are several ways you can erase personal data from Spotify:",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "to remove audio content you have saved, select the relevant content and choose to remove it.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "For example, you can remove a track from your playlist or remove an artist you've saved to your library",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "to request erasure of your account data from Spotify, follow the steps on our",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "This data includes your User Data, Usage Data and other data listed in",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "for any other deletion requests, you can",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Request that we stop processing all or some of your personal data.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "your personal data is inaccurate",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "our processing is unlawful",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "we do not need your information for a specific purpose, or",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "you object to our processing and we are assessing your objection request.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You can request that we stop this processing temporarily or permanently.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You can exercise your right to restriction by",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Object to us processing your personal data.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Spotify is processing your personal data on the legal basis of legitimate interests, or",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "Spotify is processing your personal data for tailored advertising",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "To exercise your right to object, you can:",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "use controls on the Spotify Service to switch off or adjust some features which process your personal data.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "These tables set out the categories of personal data we collect from you.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "Personal data that we need to create your Spotify account and that enables you to use the Spotify Service.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "The type of data collected and used depends on the type of Service Option you have.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "It also depends on how you create your account, the country you are in, and if you use third party services to sign in.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We receive this data from you e.g. from the sign up form or account page.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We also collect some of this data from your device e.g. country or region.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We may ask for and process your street address for the following reasons:",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "In some cases, we may use a third party application to help you verify your address, such as Google Maps.",
+      "category": "sharing",
+      "risk": "med"
+    },
+    {
+      "quote": "Personal data collected and processed about you when you're accessing or using the Spotify Service.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "When this sharing occurs, the third party service may store a copy of it to support their features.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "We will only share the following personal data with those outlined in the table below",
+      "category": "sharing",
+      "risk": "low"
+    },
+    {
+      "quote": "This will be publicly displayed to anyone who uses the Spotify Support Community.",
+      "category": "sharing",
+      "risk": "med"
+    },
+    {
+      "quote": "We'll also display any questions or comments you post.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "To share information about your use of the Spotify Service with other Spotify users.",
+      "category": "sharing",
+      "risk": "med"
+    },
+    {
+      "quote": "You can also choose to create or join a shared playlist with other users.",
+      "category": "sharing",
+      "risk": "low"
+    },
+    {
+      "quote": "Shared playlists give you social recommendations based on your listening activity.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We keep your personal data only as long as necessary to provide you with the Spotify Service and for Spotify's legitimate and essential business purposes",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "It's your right to request that we delete certain of your personal data.",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "You can also delete certain personal data directly from the Spotify Service: for example, you can edit or delete your profile picture.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Where users are able to see and update the personal data themselves, we keep the information for as long as the user chooses unless one of the limited purposes described below applies.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "When you register for an account on the Spotify Support Community, we'll ask you to create a profile name.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We keep your personal data only as long as necessary to provide you with the Spotify Service and for Spotify's legitimate and essential business purposes, such as:",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "For example, personal data you may input as part of search queries is deleted after 90 days.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "We keep some data until your Spotify account is deleted.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "We also keep streaming history for the life of an account, for example, to provide retrospective playlists that users enjoy and personalised recommendations that take listening habits into account (for example, Your Time Capsule or Your Summer Rewind).",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "When your Spotify account is deleted, this category of your data is deleted or de-identified.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "After your account is deleted, we keep some data for a longer time period but for very limited purposes.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "For example, we may be subject to legal or contractual obligations that require this.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "These may include mandatory data retention laws, government orders to preserve data relevant to an investigation, or data kept for the purposes of litigation.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "We may also keep data that has been removed from the Spotify Service for a limited period of time.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "Age Check Data is deleted immediately after your Age Check is complete.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "Because of the global nature of our business, Spotify shares your personal data internationally with the categories of recipients listed in Section 5 above.",
+      "category": "sharing",
+      "risk": "high"
+    },
+    {
+      "quote": "This includes processing of your data in countries whose data protection laws are not considered to be as strong as EU/EEA laws or the laws which apply where you live.",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "For example, they may not give you the same rights over your data.",
+      "category": "user_rights",
+      "risk": "high"
+    },
+    {
+      "quote": "This means that these countries have adequate laws to protect personal data as determined by the European Commission.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "Transfers of personal data to other countries outside of the EU/EEA are protected by Standard Contractual Clauses ('SCCs') as the appropriate safeguard.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "These clauses require the third party to protect your data and to provide you with EU-level rights and protections.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You can exercise your rights under the Standard Contractual Clauses by contacting us or the third party who processes your personal data.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "We also identify and use additional protections as appropriate for each data transfer including",
+      "category": "security",
+      "risk": "low"
+    },
+    {
+      "quote": "The Spotify Service (outside of Managed Accounts or Spotify Kids) that is tied to this privacy policy has a minimum age limit in each country or region (the \"Age Limit\").",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "If you're under the Age Limit, do not create or use the standard Spotify Service.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Instead, we recommend asking a parent or guardian to create a Managed Account for you, where available.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "If you are above the Age Limit but under the age of majority in your country (a \"Minor\"), you may use the Spotify Service only with the consent of your parent or legal guardian.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "We do not knowingly collect or use personal data from children under the applicable Age Limit outside of Managed Accounts or Spotify Kids.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "If you are a parent or guardian and become aware that your child, who is under the applicable Age Limit, has provided personal data to Spotify in any other context, contact us.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "If we learn that we've collected the personal data of a child under the applicable Age Limit, we'll take reasonable steps to delete the personal data.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "This may require us to delete the Spotify account for that child.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "When using a shared device on the Spotify Service, be cautious about playing or recommending any inappropriate content to Minors.",
+      "category": "user_rights",
+      "risk": "low"
+    }
+  ],
+  "grounding": [
+    {
+      "statement": 0,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-6(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-6(1)",
+        "GDPR-6(3)",
+        "DPDP-4",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 1,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-15(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-15(3)",
+        "DPDP-11",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 2,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(9)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-15(1)",
+        "DPDP-8(9)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 3,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-12",
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 4,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "DPDP-12",
+        "GDPR-17(2)",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 5,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(3)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(3)",
+        "GDPR-17(1)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 6,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "The statement asserts that the company's interests can override your right to have data deleted, which conflicts with GDPR Article 17(1) requiring erasure when data is no longer necessary or when valid objections override legitimate grounds.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 7,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-6(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-6(4)",
+        "GDPR-6(1)",
+        "DPDP-7(h)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 8,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(3)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(3)",
+        "GDPR-17(1)",
+        "DPDP-8(7)",
+        "DPDP-7(d)"
+      ]
+    },
+    {
+      "statement": 9,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(3)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(3)",
+        "GDPR-6(1)",
+        "DPDP-7(e)",
+        "DPDP-7(d)"
+      ]
+    },
+    {
+      "statement": 10,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-13",
+        "GDPR-13(2)",
+        "DPDP-8(10)",
+        "GDPR-13(3)"
+      ]
+    },
+    {
+      "statement": 11,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(2)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 12,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(2)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 13,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 14,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(2)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 15,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-7(a)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-7(a)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 16,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "DPDP-12",
+        "GDPR-17(2)",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 17,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(6)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-15(1)",
+        "DPDP-12",
+        "DPDP-6(6)"
+      ]
+    },
+    {
+      "statement": 18,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-12",
+        "GDPR-15(1)",
+        "GDPR-5(1)",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 19,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-4",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-6(1)",
+        "GDPR-6(4)",
+        "DPDP-4",
+        "DPDP-6(6)"
+      ]
+    },
+    {
+      "statement": 20,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-7(a)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-6(4)",
+        "DPDP-7(a)",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 21,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-5(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(2)",
+        "DPDP-5(2)",
+        "DPDP-6(5)"
+      ]
+    },
+    {
+      "statement": 22,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(4)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "DPDP-6(6)",
+        "GDPR-17(1)",
+        "DPDP-6(4)"
+      ]
+    },
+    {
+      "statement": 23,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-15(4)",
+        "DPDP-12",
+        "DPDP-16"
+      ]
+    },
+    {
+      "statement": 24,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-13(2)",
+        "DPDP-12",
+        "DPDP-6(6)"
+      ]
+    },
+    {
+      "statement": 25,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-6(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-6(1)",
+        "GDPR-13(1)",
+        "DPDP-4",
+        "DPDP-7(c)"
+      ]
+    },
+    {
+      "statement": 26,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(3)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-6(4)",
+        "DPDP-4",
+        "DPDP-9"
+      ]
+    },
+    {
+      "statement": 27,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-15(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-13",
+        "DPDP-6(3)"
+      ]
+    },
+    {
+      "statement": 28,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(4)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-15(1)",
+        "DPDP-12",
+        "DPDP-6(4)"
+      ]
+    },
+    {
+      "statement": 29,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-7(a)",
+        "DPDP-4"
+      ]
+    },
+    {
+      "statement": 30,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-15(1)",
+        "DPDP-12",
+        "DPDP-4"
+      ]
+    },
+    {
+      "statement": 31,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-7(a)",
+        "DPDP-7(b)"
+      ]
+    },
+    {
+      "statement": 32,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(3)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(2)",
+        "GDPR-8(1)",
+        "DPDP-6(3)",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 33,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-15(1)",
+        "DPDP-7(a)",
+        "DPDP-5(1)"
+      ]
+    },
+    {
+      "statement": 34,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-7(e)",
+        "DPDP-7(h)"
+      ]
+    },
+    {
+      "statement": 35,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-7(a)",
+        "DPDP-7(b)"
+      ]
+    },
+    {
+      "statement": 36,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-13(3)",
+      "explanation": "Sharing personal data with third-party applications like Google Maps for verification involves external disclosures that must be transparent under Article 13(3) of the GDPR regarding further processing or purpose changes.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "DPDP-7(b)",
+        "GDPR-15(1)",
+        "DPDP-7(e)"
+      ]
+    },
+    {
+      "statement": 37,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-4",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(1)",
+        "DPDP-4",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 38,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-13(3)",
+      "explanation": "Allowing third-party services to store copies of shared data impacts data retention and further processing controls under Article 13(3) of the GDPR.",
+      "retrieved": [
+        "GDPR-15(3)",
+        "GDPR-13(3)",
+        "DPDP-8(3)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 39,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-11",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 40,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-17(2)",
+      "explanation": "Making user data publicly displayed in a community forum makes future erasure under Article 17(2) of the GDPR challenging when copies are replicated.",
+      "retrieved": [
+        "GDPR-17(2)",
+        "GDPR-17(1)",
+        "DPDP-13",
+        "DPDP-8(9)"
+      ]
+    },
+    {
+      "statement": 41,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-8(9)",
+        "GDPR-13(2)",
+        "GDPR-13(3)",
+        "DPDP-5(2)"
+      ]
+    },
+    {
+      "statement": 42,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-15(1)",
+      "explanation": "Sharing information with other users without naming specific recipients makes it unclear who receives your data, contrary to GDPR Article 15(1).",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(3)",
+        "DPDP-11",
+        "DPDP-5(2)"
+      ]
+    },
+    {
+      "statement": 43,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-15(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-32(4)",
+        "DPDP-11",
+        "DPDP-6(4)"
+      ]
+    },
+    {
+      "statement": 44,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-7(a)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-15(4)",
+        "DPDP-11",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 45,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-5(1)",
+      "explanation": "Retaining personal data for essential business purposes is open-ended and vague, failing to ensure data is kept no longer than necessary under GDPR Article 5(1).",
+      "retrieved": [
+        "GDPR-5(1)",
+        "GDPR-17(3)",
+        "DPDP-8(7)",
+        "DPDP-8(8)"
+      ]
+    },
+    {
+      "statement": 46,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "Limiting the right to delete to certain personal data weakens the absolute right to erasure under GDPR Article 17(1).",
+      "retrieved": [
+        "GDPR-17(1)",
+        "DPDP-12",
+        "GDPR-17(2)",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 47,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-15(1)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 48,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-5(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-5(1)",
+        "GDPR-13(3)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 49,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-8(9)",
+        "DPDP-13"
+      ]
+    },
+    {
+      "statement": 50,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-5(1)",
+      "explanation": "Under the GDPR, personal data must be kept for no longer than necessary for the purposes for which it is processed. Retaining data indefinitely for vague legitimate and essential business purposes creates uncertainty.",
+      "retrieved": [
+        "GDPR-5(1)",
+        "GDPR-17(3)",
+        "DPDP-4",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 51,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 52,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 53,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-5(1)",
+      "explanation": "Under the GDPR, personal data must be kept for no longer than necessary for processing purposes. Keeping streaming history for the entire life of an account without a clear timeframe or deletion trigger creates open-ended retention.",
+      "retrieved": [
+        "GDPR-5(1)",
+        "GDPR-13(2)",
+        "DPDP-6(5)",
+        "DPDP-5(2)"
+      ]
+    },
+    {
+      "statement": 54,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 55,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "Retaining data after account deletion for undefined purposes limits your GDPR right to erasure.",
+      "retrieved": [
+        "GDPR-17(3)",
+        "GDPR-17(1)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 56,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-6(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-6(1)",
+        "GDPR-17(3)",
+        "DPDP-7(d)",
+        "DPDP-7(e)"
+      ]
+    },
+    {
+      "statement": 57,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(3)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-7(e)",
+        "DPDP-7(d)",
+        "GDPR-17(3)",
+        "GDPR-6(3)"
+      ]
+    },
+    {
+      "statement": 58,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "Keeping removed data for a limited period without defining exact retention timeframes reduces transparency regarding your GDPR right to erasure.",
+      "retrieved": [
+        "GDPR-17(3)",
+        "GDPR-17(1)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 59,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-5(1)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 60,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-44",
+      "explanation": "International data transfers must ensure that the level of protection guaranteed by the GDPR is not undermined, which can be a concern when data moves globally.",
+      "retrieved": [
+        "GDPR-44",
+        "GDPR-15(2)",
+        "DPDP-16",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 61,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-44",
+      "explanation": "Processing data in countries with weaker data protection laws may undermine the level of protection required under the GDPR.",
+      "retrieved": [
+        "GDPR-44",
+        "GDPR-15(2)",
+        "DPDP-16",
+        "DPDP-7(e)"
+      ]
+    },
+    {
+      "statement": 62,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-15(2)",
+      "explanation": "Data subjects have the right to be informed of appropriate safeguards when data is transferred internationally under the GDPR.",
+      "retrieved": [
+        "GDPR-15(2)",
+        "GDPR-15(4)",
+        "DPDP-13",
+        "DPDP-16"
+      ]
+    },
+    {
+      "statement": 63,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-44",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-44",
+        "GDPR-15(2)",
+        "DPDP-16",
+        "DPDP-7(e)"
+      ]
+    },
+    {
+      "statement": 64,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-44",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-44",
+        "GDPR-15(2)",
+        "DPDP-16",
+        "DPDP-8(5)"
+      ]
+    },
+    {
+      "statement": 65,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-44",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(2)",
+        "GDPR-44",
+        "DPDP-8(2)",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 66,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-15(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(2)",
+        "GDPR-15(1)",
+        "DPDP-13",
+        "DPDP-8(9)"
+      ]
+    },
+    {
+      "statement": 67,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(5)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(2)",
+        "GDPR-32(2)",
+        "DPDP-8(5)",
+        "DPDP-16"
+      ]
+    },
+    {
+      "statement": 68,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-8(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-2(f)",
+        "DPDP-9",
+        "GDPR-15(1)"
+      ]
+    },
+    {
+      "statement": 69,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-8(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-2(f)",
+        "DPDP-9",
+        "GDPR-13(2)"
+      ]
+    },
+    {
+      "statement": 70,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-9",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-9",
+        "DPDP-2(f)",
+        "GDPR-13(1)"
+      ]
+    },
+    {
+      "statement": 71,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-8(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-9",
+        "DPDP-2(f)",
+        "GDPR-6(1)"
+      ]
+    },
+    {
+      "statement": 72,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-8(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-2(f)",
+        "DPDP-9",
+        "GDPR-13(1)"
+      ]
+    },
+    {
+      "statement": 73,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-9",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "GDPR-15(1)",
+        "DPDP-9",
+        "DPDP-2(f)"
+      ]
+    },
+    {
+      "statement": 74,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-9",
+        "GDPR-17(1)",
+        "DPDP-2(f)"
+      ]
+    },
+    {
+      "statement": 75,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "GDPR-17(1)",
+        "DPDP-9",
+        "DPDP-2(f)"
+      ]
+    },
+    {
+      "statement": 76,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-8(1)",
+        "DPDP-9",
+        "DPDP-2(f)",
+        "GDPR-32(2)"
+      ]
+    }
+  ],
+  "stats": {
+    "extract": {
+      "windows": 8,
+      "calls": 9,
+      "tokens_in": 11499,
+      "tokens_out": 4018,
+      "extracted": 78,
+      "invalid_first": 3,
+      "retried": 1,
+      "dropped": 3
+    },
+    "ground": {
+      "statements": 77,
+      "calls": 13,
+      "tokens_in": 73029,
+      "tokens_out": 4625,
+      "flagged": 14,
+      "ungrounded": 0,
+      "cite_invalid_first": 0,
+      "cite_dropped": 0,
+      "missing": 0
+    },
+    "contradictions": {
+      "groups": 5,
+      "calls": 5,
+      "tokens_in": 5684,
+      "tokens_out": 485,
+      "proposed": 3,
+      "confirmed": 1
+    },
+    "summary": {
+      "calls": 1,
+      "tokens_in": 1559,
+      "tokens_out": 511,
+      "findings": 15,
+      "summary_words": 111,
+      "checklist_dropped": 0
+    }
+  }
+}

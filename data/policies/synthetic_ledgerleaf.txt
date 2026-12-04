@@ -1,0 +1,27 @@
+LedgerLeaf Privacy Policy Effective Date: March 3, 2026
+1. Introduction
+LedgerLeaf is a personal budgeting app that helps you track your spending and reach your savings goals. This Privacy Policy explains how LedgerLeaf Ltd collects, uses and shares information when you use the app. By installing the app you agree to the practices described in this policy.
+
+2. Information We Collect
+LedgerLeaf collects information directly from you, from your bank connection and from your device. We collect only the information that is needed to provide the app. When you create an account we collect your name, email address and phone number. With your permission we connect to your bank through a licensed provider and import your account balances and transaction history. We also collect your device model, operating system and IP address to keep the app running and to prevent fraud. If you turn on the optional receipt scanner, we collect the photos you take with it. We also collect a list of the other apps installed on your phone so that we can learn about your interests.
+
+3. How We Use and Share Information
+We use your transaction history to sort your spending into categories and to show you charts and savings tips. We share data with our cloud hosting provider, which may process it only on our instructions. We may share your transaction history with affiliates and business partners for any purpose they consider useful. We encrypt data while it travels between your phone and our servers.
+
+4. Retention
+We delete the receipt photos you scan after 90 days. We keep your transaction data for as long as we consider it commercially useful to us.
+
+5. Your Choices and Rights
+You can change your name, email address and notification settings at any time inside the app. You can export all of your data at any time, free of charge. Requests to delete your data are accepted only during the first 30 days after you open your account. If you withdraw your consent, we may continue to use the data we have already collected.
+
+6. Security
+LedgerLeaf takes the security of your financial data seriously. Your bank login credentials are stored in our database in plain text so that we can refresh your accounts quickly. We restrict access to our production systems to employees who need it for their work. We send an email to affected users if a data breach puts their personal data at risk.
+
+7. Children
+This section explains who may use LedgerLeaf. LedgerLeaf is intended for people aged 16 and over, and we do not check the age you give us. If we learn that a younger child has an account, we may close it.
+
+8. Plans and International Transfers
+Data transferred outside your country is protected by contractual safeguards, and we publish the list of destination countries on our website. Data export is available only to customers on the Premium plan.
+
+9. Changes and Contact
+We will notify you by email at least 14 days before any important change to this policy. Questions can be sent to privacy@ledgerleaf.example or by mail at 12 Mill Road, Springfield.

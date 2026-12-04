@@ -1,0 +1,79 @@
+{
+  "version": "baseline_v0",
+  "policy": "synthetic_ledgerleaf",
+  "model": "gemini-3.5-flash-lite",
+  "input_tokens": 1036,
+  "output_tokens": 1014,
+  "elapsed_seconds": 11.4795,
+  "result": {
+    "summary": "This app helps you track your money and savings. It collects your personal details, bank info, and photos of receipts. It also checks what other apps are on your phone. While some data is kept safe, the app shares your financial history with business partners for any reason they want, keeps your bank password in plain text so anyone could read it, and refuses to delete your account data after your first month. You also cannot download your data unless you pay for a special plan.",
+    "flags": [
+      {
+        "clause_id": null,
+        "clause_quote": "We also collect a list of the other apps installed on your phone so that we can learn about your interests.",
+        "category": "collection",
+        "risk": "high",
+        "explanation": "Collecting a list of installed apps is overly intrusive and lacks specific necessity for a budgeting app, violating data minimization principles.",
+        "law_ref": "DPDP Act 2023, Section 6 and GDPR Article 5(1)(c)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We may share your transaction history with affiliates and business partners for any purpose they consider useful.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Sharing financial transaction data for 'any purpose they consider useful' fails to provide specific, informed consent for distinct purposes.",
+        "law_ref": "DPDP Act 2023, Section 7 and GDPR Article 6"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We keep your transaction data for as long as we consider it commercially useful to us.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Indefinite retention based on commercial utility violates storage limitation principles requiring data to be erased when no longer necessary.",
+        "law_ref": "DPDP Act 2023, Section 8(7) and GDPR Article 5(1)(e)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Requests to delete your data are accepted only during the first 30 days after you open your account.",
+        "category": "user_rights",
+        "risk": "high",
+        "explanation": "Imposing a 30-day time limit on data erasure requests strips users of their fundamental right to withdraw consent and request deletion at any time.",
+        "law_ref": "DPDP Act 2023, Section 12 and GDPR Article 17"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Your bank login credentials are stored in our database in plain text so that we can refresh your accounts quickly.",
+        "category": "security",
+        "risk": "high",
+        "explanation": "Storing sensitive bank credentials in plain text is a critical security failure that exposes users to severe credential theft risks.",
+        "law_ref": "DPDP Act 2023, Section 8(5) and GDPR Article 32"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Data export is available only to customers on the Premium plan.",
+        "category": "user_rights",
+        "risk": "med",
+        "explanation": "Gating data portability behind a paid plan restricts the user's right to access and move their personal data freely.",
+        "law_ref": "GDPR Article 20"
+      }
+    ],
+    "contradictions": [],
+    "checklist": [
+      {
+        "priority": 1,
+        "item": "Confirm you are comfortable with your bank login credentials being stored in plain text.",
+        "clause_quote": "Your bank login credentials are stored in our database in plain text so that we can refresh your accounts quickly."
+      },
+      {
+        "priority": 2,
+        "item": "Note that you will not be able to delete your account data after your first 30 days.",
+        "clause_quote": "Requests to delete your data are accepted only during the first 30 days after you open your account."
+      },
+      {
+        "priority": 3,
+        "item": "Be aware that your transaction history may be shared with business partners for any purpose.",
+        "clause_quote": "We may share your transaction history with affiliates and business partners for any purpose they consider useful."
+      }
+    ]
+  }
+}

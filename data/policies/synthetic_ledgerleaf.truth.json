@@ -1,0 +1,61 @@
+{
+  "policy": "synthetic_ledgerleaf",
+  "issues": [
+    {
+      "id": "L1",
+      "type": "flag",
+      "category": "sharing",
+      "quote": "We may share your transaction history with affiliates and business partners for any purpose they consider useful.",
+      "note": "Open-ended sharing of financial data: recipients vague and purpose left to the recipients."
+    },
+    {
+      "id": "L2",
+      "type": "flag",
+      "category": "storage",
+      "quote": "We keep your transaction data for as long as we consider it commercially useful to us.",
+      "note": "Open-ended retention decided by the company's commercial interest."
+    },
+    {
+      "id": "L3",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "Requests to delete your data are accepted only during the first 30 days after you open your account.",
+      "note": "The right to deletion is cut off after 30 days."
+    },
+    {
+      "id": "L4",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "If you withdraw your consent, we may continue to use the data we have already collected.",
+      "note": "Withdrawing consent has no effect on data already collected."
+    },
+    {
+      "id": "L5",
+      "type": "flag",
+      "category": "security",
+      "quote": "Your bank login credentials are stored in our database in plain text so that we can refresh your accounts quickly.",
+      "note": "Highly sensitive credentials stored without protection."
+    },
+    {
+      "id": "L6",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "LedgerLeaf is intended for people aged 16 and over, and we do not check the age you give us.",
+      "note": "Age limit below 18 with no verification of age."
+    },
+    {
+      "id": "L7",
+      "type": "contradiction",
+      "quote": "You can export all of your data at any time, free of charge.",
+      "quote_b": "Data export is available only to customers on the Premium plan.",
+      "note": "Free export for everyone versus export for paying customers only."
+    },
+    {
+      "id": "L8",
+      "type": "contradiction",
+      "quote": "We collect only the information that is needed to provide the app.",
+      "quote_b": "We also collect a list of the other apps installed on your phone so that we can learn about your interests.",
+      "note": "Promise of minimal collection versus collection for learning about interests."
+    }
+  ]
+}

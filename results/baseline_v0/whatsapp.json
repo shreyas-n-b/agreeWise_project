@@ -1,0 +1,42 @@
+{
+  "version": "baseline_v0",
+  "policy": "whatsapp",
+  "model": "gemini-3.5-flash-lite",
+  "input_tokens": 3151,
+  "output_tokens": 587,
+  "elapsed_seconds": 11.1135,
+  "result": {
+    "summary": "WhatsApp collects your phone number, contacts, location, and device details to let you chat. They share your data with other Meta companies and service providers worldwide. While your messages are locked with end-to-end encryption so strangers can not read them, WhatsApp still tracks a lot of details about who you talk to and when. You can delete your account anytime to wipe your data from their servers.",
+    "flags": [
+      {
+        "clause_id": null,
+        "clause_quote": "Even if you do not use our location-related features, we use IP addresses and other information like phone number area codes to estimate your general location (e.g., city and country).",
+        "category": "collection",
+        "risk": "med",
+        "explanation": "Estimating user location even when location features are disabled may infringe upon data minimization principles.",
+        "law_ref": "GDPR Article 5(1)(c)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Your information may, for example, be transferred or transmitted to, or stored and processed in, the United States; countries or territories where the Meta Companies’ affiliates and partners, or our service providers are located; or any other country or territory globally where our Services are provided outside of where you live for the purposes as described in this Privacy Policy.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Broad international transfers of personal data to various global jurisdictions without explicit adequacy safeguards specified in the text pose compliance risks under strict data localization and transfer laws.",
+        "law_ref": "DPDP Act 2023, Section 16"
+      }
+    ],
+    "contradictions": [],
+    "checklist": [
+      {
+        "priority": 1,
+        "item": "Review how your account information and phone number are visible to anyone on the service by default and adjust your settings.",
+        "clause_quote": "Your phone number, profile name and photo, \"about\" information, last seen information, and message receipts are available to anyone who uses our Services, although you can configure your Services settings to manage certain information available to other users, including businesses, with whom you communicate."
+      },
+      {
+        "priority": 2,
+        "item": "Be aware that uninstalling the app does not delete your data; you must use the in-app delete account feature.",
+        "clause_quote": "Be mindful that if you only delete WhatsApp from your device without using our in-app delete my account feature, your information will be stored with us for a longer period."
+      }
+    ]
+  }
+}

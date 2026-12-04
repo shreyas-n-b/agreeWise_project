@@ -1,0 +1,490 @@
+{
+  "policy": "synthetic_acmefit",
+  "version": "v1",
+  "calls": 12,
+  "input_tokens": 23418,
+  "output_tokens": 3057,
+  "elapsed_seconds": 15.0265,
+  "result": {
+    "summary": "This privacy policy has some big mixed messages and risks for your data. First, it says they never sell your data, but then admits they get paid by advertisers to share your fitness details and device IDs. Second, it promises to delete your account data in 30 days, but also says they keep your activity data forever. They also say they can refuse to let you see your data, keep your data on servers anywhere in the world, share it with unnamed partners, and might not tell you if there is a data breach. Be very careful with what you share.",
+    "flags": [
+      {
+        "clause_id": null,
+        "clause_quote": "In addition, we may share your personal data with selected partners for business purposes.",
+        "category": "sharing",
+        "risk": "med",
+        "explanation": "Sharing personal data with undisclosed selected partners for general business purposes conflicts with transparency requirements to inform users of specific recipients and purposes.",
+        "law_ref": "GDPR-13(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "However, AcmeFit receives payment from advertising partners in return for access to user-level data, including fitness interests and device identifiers, to support targeted promotions.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Disclosing user-level fitness and device data to advertisers in exchange for payment conflicts with accuracy and accountability obligations regarding data disclosures.",
+        "law_ref": "DPDP-8(3)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Nevertheless, your activity data is kept indefinitely for analytics even after account deletion to improve our internal trend models.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Retaining user activity data indefinitely for internal analytics after account deletion conflicts with the requirement to erase data when the purpose is no longer served or consent is withdrawn.",
+        "law_ref": "DPDP-8(7)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Users may also contact us to request access to their personal data, and we respond to such requests at our sole discretion.",
+        "category": "user_rights",
+        "risk": "high",
+        "explanation": "Reserving sole discretion over whether to grant data access requests conflicts with the statutory right of access required by DPDP Section 11 and GDPR Article 15.",
+        "law_ref": "DPDP-11"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "However, AcmeFit does not notify users of data breaches unless its enterprise contracts specifically require such notification.",
+        "category": "user_rights",
+        "risk": "high",
+        "explanation": "Conditioning breach notifications on enterprise contracts violates the requirement to inform each affected user of a personal data breach under DPDP Section 8(6).",
+        "law_ref": "DPDP-8(6)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Your personal data may be stored and processed on servers located in any country around the world.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Unrestricted global storage without mentioning required data transfer safeguards or restrictions weakens compliance with GDPR Chapter V transfer principles and DPDP Section 16.",
+        "law_ref": "GDPR-44"
+      }
+    ],
+    "contradictions": [
+      {
+        "quote_a": "AcmeFit never sells your personal data to third parties.",
+        "quote_b": "However, AcmeFit receives payment from advertising partners in return for access to user-level data, including fitness interests and device identifiers, to support targeted promotions.",
+        "explanation": "The policy promises never to sell your data, but then admits to receiving payments from advertisers in exchange for access to your personal data."
+      },
+      {
+        "quote_a": "If you close your account through the app settings, your personal data is permanently deleted within 30 days of account deletion.",
+        "quote_b": "Nevertheless, your activity data is kept indefinitely for analytics even after account deletion to improve our internal trend models.",
+        "explanation": "One statement promises your data will be permanently deleted 30 days after closing your account, while another states your activity data is kept indefinitely after account deletion."
+      }
+    ],
+    "checklist": [
+      {
+        "priority": 1,
+        "item": "Watch out for advertisers getting access to your fitness interests and device IDs even though the policy claims data is not sold.",
+        "clause_quote": "AcmeFit never sells your personal data to third parties."
+      },
+      {
+        "priority": 2,
+        "item": "Check how your activity data is handled since the policy gives conflicting promises about deleting it versus keeping it forever.",
+        "clause_quote": "If you close your account through the app settings, your personal data is permanently deleted within 30 days of account deletion."
+      },
+      {
+        "priority": 3,
+        "item": "Ask the company how to access your data since they claim they can review requests at their sole discretion.",
+        "clause_quote": "Users may also contact us to request access to their personal data, and we respond to such requests at our sole discretion."
+      },
+      {
+        "priority": 4,
+        "item": "Find out if you will be notified if your data is ever part of a security breach.",
+        "clause_quote": "However, AcmeFit does not notify users of data breaches unless its enterprise contracts specifically require such notification."
+      },
+      {
+        "priority": 5,
+        "item": "Ask where in the world your personal data might be stored and processed.",
+        "clause_quote": "Your personal data may be stored and processed on servers located in any country around the world."
+      },
+      {
+        "priority": 6,
+        "item": "Ask the company to name the selected partners they share your data with.",
+        "clause_quote": "In addition, we may share your personal data with selected partners for business purposes."
+      }
+    ]
+  },
+  "statements": [
+    {
+      "quote": "By creating an account or using the AcmeFit app, you agree to the practices described in this policy.",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "When you register for an AcmeFit account, we collect your name, email address, password hash, age, and basic profile settings.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "During workouts, the app records activity metrics such as step counts, distance covered, workout duration, calories burned, and optional GPS route logs that you choose to start.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We use this information to display your fitness history, calculate workout summaries, maintain your account, and troubleshoot technical issues in the app.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We also use strictly necessary session cookies on our web dashboard solely to keep you signed in and remember your unit preferences.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We rely on service providers to host our application and deliver transactional account emails, such as password reset messages.",
+      "category": "sharing",
+      "risk": "low"
+    },
+    {
+      "quote": "In addition, we may share your personal data with selected partners for business purposes.",
+      "category": "sharing",
+      "risk": "high"
+    },
+    {
+      "quote": "AcmeFit never sells your personal data to third parties.",
+      "category": "sharing",
+      "risk": "low"
+    },
+    {
+      "quote": "However, AcmeFit receives payment from advertising partners in return for access to user-level data, including fitness interests and device identifiers, to support targeted promotions.",
+      "category": "sharing",
+      "risk": "high"
+    },
+    {
+      "quote": "We retain your account profile and workout records for as long as your account remains active so you can review your fitness progress over time.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "If you close your account through the app settings, your personal data is permanently deleted within 30 days of account deletion.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "Nevertheless, your activity data is kept indefinitely for analytics even after account deletion to improve our internal trend models.",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "The AcmeFit service is strictly for users aged 13 and above, and we do not knowingly collect personal data from children under 13.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You may update your display name and measurement units directly inside your profile settings at any time.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Users may also contact us to request access to their personal data, and we respond to such requests at our sole discretion.",
+      "category": "user_rights",
+      "risk": "high"
+    },
+    {
+      "quote": "We apply basic administrative procedures to manage internal access to our production systems.",
+      "category": "security",
+      "risk": "med"
+    },
+    {
+      "quote": "However, AcmeFit does not notify users of data breaches unless its enterprise contracts specifically require such notification.",
+      "category": "user_rights",
+      "risk": "high"
+    },
+    {
+      "quote": "Your personal data may be stored and processed on servers located in any country around the world.",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "We may update this Privacy Policy from time to time to reflect operational or product changes, and we will post the revised policy with an updated effective date inside the app.",
+      "category": "user_rights",
+      "risk": "med"
+    }
+  ],
+  "grounding": [
+    {
+      "statement": 0,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-13(1)",
+        "DPDP-7(f)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 1,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-7(a)",
+        "DPDP-4"
+      ]
+    },
+    {
+      "statement": 2,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-15(1)",
+        "DPDP-7(g)",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 3,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-7(f)",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 4,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-7(a)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-32(4)",
+        "DPDP-7(a)",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 5,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(2)",
+        "GDPR-32(1)",
+        "DPDP-8(2)",
+        "DPDP-6(6)"
+      ]
+    },
+    {
+      "statement": 6,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "Sharing personal data with undisclosed selected partners for general business purposes conflicts with transparency requirements to inform users of specific recipients and purposes.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-7(a)",
+        "DPDP-4"
+      ]
+    },
+    {
+      "statement": 7,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-7(a)",
+        "DPDP-4"
+      ]
+    },
+    {
+      "statement": 8,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "DPDP-8(3)",
+      "explanation": "Disclosing user-level fitness and device data to advertisers in exchange for payment conflicts with accuracy and accountability obligations regarding data disclosures.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-15(1)",
+        "DPDP-7(a)",
+        "DPDP-8(3)"
+      ]
+    },
+    {
+      "statement": 9,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(7)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-5(1)",
+        "DPDP-8(8)",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 10,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(7)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(2)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 11,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "DPDP-8(7)",
+      "explanation": "Retaining user activity data indefinitely for internal analytics after account deletion conflicts with the requirement to erase data when the purpose is no longer served or consent is withdrawn.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 12,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-9",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "DPDP-9",
+        "GDPR-13(3)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 13,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(4)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-6(4)",
+        "DPDP-5(3)"
+      ]
+    },
+    {
+      "statement": 14,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "DPDP-11",
+      "explanation": "Reserving sole discretion over whether to grant data access requests conflicts with the statutory right of access required by DPDP Section 11 and GDPR Article 15.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-15(3)",
+        "DPDP-11",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 15,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(5)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(4)",
+        "GDPR-32(1)",
+        "DPDP-7(i)",
+        "DPDP-8(5)"
+      ]
+    },
+    {
+      "statement": 16,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "DPDP-8(6)",
+      "explanation": "Conditioning breach notifications on enterprise contracts violates the requirement to inform each affected user of a personal data breach under DPDP Section 8(6).",
+      "retrieved": [
+        "GDPR-33(2)",
+        "GDPR-33(5)",
+        "DPDP-8(6)",
+        "DPDP-8(5)"
+      ]
+    },
+    {
+      "statement": 17,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-44",
+      "explanation": "Unrestricted global storage without mentioning required data transfer safeguards or restrictions weakens compliance with GDPR Chapter V transfer principles and DPDP Section 16.",
+      "retrieved": [
+        "GDPR-44",
+        "DPDP-16",
+        "GDPR-15(2)",
+        "DPDP-6(5)"
+      ]
+    },
+    {
+      "statement": 18,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-13(3)",
+        "DPDP-12",
+        "DPDP-5(2)"
+      ]
+    }
+  ],
+  "stats": {
+    "extract": {
+      "windows": 2,
+      "calls": 2,
+      "tokens_in": 2447,
+      "tokens_out": 915,
+      "extracted": 19,
+      "invalid_first": 0,
+      "retried": 0,
+      "dropped": 0
+    },
+    "ground": {
+      "statements": 19,
+      "calls": 4,
+      "tokens_in": 16616,
+      "tokens_out": 1203,
+      "flagged": 6,
+      "ungrounded": 0,
+      "cite_invalid_first": 0,
+      "cite_dropped": 0,
+      "missing": 0
+    },
+    "contradictions": {
+      "groups": 5,
+      "calls": 5,
+      "tokens_in": 3364,
+      "tokens_out": 534,
+      "proposed": 4,
+      "confirmed": 2
+    },
+    "summary": {
+      "calls": 1,
+      "tokens_in": 991,
+      "tokens_out": 405,
+      "findings": 8,
+      "summary_words": 101,
+      "checklist_dropped": 0
+    }
+  }
+}

@@ -1,0 +1,1618 @@
+{
+  "policy": "whatsapp",
+  "version": "v2",
+  "calls": 28,
+  "input_tokens": 92248,
+  "output_tokens": 10176,
+  "elapsed_seconds": 174.4051,
+  "result": {
+    "summary": "This privacy policy has a few big issues. Your personal information, like your phone number and messages, can be shared with many others, including other companies and people all over the world who might save or reshare it. Your profile details and message receipts can also be seen by anyone using the service. The app collects a lot of data and keeps it for as long as needed for broad purposes, without a clear end date. Also, data is sent to different countries with different privacy rules. Finally, deleting the app from your phone does not delete your account, so your data stays stored longer.",
+    "flags": [
+      {
+        "clause_id": null,
+        "clause_quote": "WhatsApp must receive or collect some information to operate, provide, improve, understand, customize, support, and market our Services, including when you install, access, or use our Services.",
+        "category": "collection",
+        "risk": "med",
+        "explanation": "This statement broadly collects personal data for multiple general purposes without clarity, whereas GDPR Article 13(1) requires specific purposes and legal bases to be provided at collection.",
+        "law_ref": "GDPR-13(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "You will be notified of such collection, as appropriate.",
+        "category": "user_rights",
+        "risk": "med",
+        "explanation": "Conditioning notice on what is deemed 'appropriate' is vague and undermines the requirement under GDPR Article 13(1) to provide complete and clear information at the time of collection.",
+        "law_ref": "GDPR-13(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "You can use the contact upload feature and provide us, if permitted by applicable laws, with the phone numbers in your address book on a regular basis, including those of users of our Services and your other contacts.",
+        "category": "collection",
+        "risk": "med",
+        "explanation": "Under the EU GDPR, data collection must be transparent and limited to necessary purposes as required by GDPR Article 13. Uploading entire address books impacts individuals who may not have given consent.",
+        "law_ref": "GDPR-13(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "You share your information as you use and communicate through our Services, and we share your information to help us operate, provide, improve, understand, customize, support, and market our Services.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Sharing information to market services broadens data use beyond what GDPR Article 13 requires to be clearly specified to the user.",
+        "law_ref": "GDPR-13(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Your phone number, profile name and photo, \"about\" information, last seen information, and message receipts are available to anyone who uses our Services, although you can configure your Services settings to manage certain information available to other users, including businesses, with whom you communicate.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Making profile details and message receipts available to anyone on the services impacts transparency regarding recipients under GDPR Article 15.",
+        "law_ref": "GDPR-15(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Users, including businesses, with whom you communicate can store or reshare your information (including your phone number or messages) with others on and off our Services.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Allowing other users to store and reshare your messages without clear limits affects your control over further processing under GDPR Article 13.",
+        "law_ref": "GDPR-13(3)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We work with third-party service providers and other Meta Companies to help us operate, provide, improve, understand, customize, support, and market our Services.",
+        "category": "sharing",
+        "risk": "med",
+        "explanation": "Sharing data with broad categories of third parties and other companies without fully naming them makes it difficult to know how data is used, contrary to the transparency requirements of GDPR Article 13(1).",
+        "law_ref": "GDPR-13(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "When you or others use third-party services or other Meta Company Products that are integrated with our Services, those third-party services may receive information about what you or others share with them.",
+        "category": "sharing",
+        "risk": "med",
+        "explanation": "Sharing data with third-party services and other integrated products can lead to open-ended data flows where recipients and purposes are insufficiently defined, contrary to DPDP Section 11.",
+        "law_ref": "DPDP-11"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "If you interact with a third-party service or another Meta Company Product linked through our Services, such as when you use the in-app player to play content from a third-party platform, information about you, like your IP address and the fact that you are a WhatsApp user, may be provided to such third party or Meta Company Product.",
+        "category": "sharing",
+        "risk": "med",
+        "explanation": "Providing user data to third-party platforms and other company products during interactions lacks specific recipient identification, raising transparency concerns under GDPR Article 15(1).",
+        "law_ref": "GDPR-15(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "We store information for as long as necessary for the purposes identified in this Privacy Policy, including to provide our Services or for other legitimate purposes, such as complying with legal obligations, enforcing and preventing violations of our Terms, or protecting or defending our rights, property, and users.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "This statement keeps personal data for as long as necessary for broad or undefined purposes, impacting the principle under GDPR Article 5(1) that data identification should not be kept longer than necessary.",
+        "law_ref": "GDPR-5(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "The storage periods are determined on a case-by-case basis that depends on factors like the nature of the information, why it is collected and processed, relevant legal or operational retention needs, and legal obligations.",
+        "category": "storage",
+        "risk": "med",
+        "explanation": "Determining storage periods on a case-by-case basis without fixed retention schedules can make storage limitation unclear, contrary to GDPR Article 5(1).",
+        "law_ref": "GDPR-5(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Be mindful that if you only delete WhatsApp from your device without using our in-app delete my account feature, your information will be stored with us for a longer period.",
+        "category": "storage",
+        "risk": "med",
+        "explanation": "The statement implies that data will be retained for an extended period simply because the app was uninstalled rather than deleted via the in-app feature, which conflicts with GDPR Article 17(1) regarding erasure when data is no longer necessary.",
+        "law_ref": "GDPR-17(1)"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "WhatsApp shares information globally, both internally within the Meta Companies and externally with our partners and service providers, and with those with whom you communicate around the world, in accordance with this Privacy Policy.",
+        "category": "sharing",
+        "risk": "high",
+        "explanation": "Under the EU GDPR, any transfer of personal data to a third country or international organisation must comply with strict conditions to ensure the protection level is not undermined.",
+        "law_ref": "GDPR-44"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Your information may, for example, be transferred or transmitted to, or stored and processed in, the United States; countries or territories where the Meta Companies' affiliates and partners, or our service providers are located; or any other country or territory globally where our Services are provided outside of where you live for the purposes as described in this Privacy Policy.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Under the EU GDPR, international data transfers must comply with safeguards to ensure that the level of protection guaranteed by the regulation is not undermined.",
+        "law_ref": "GDPR-44"
+      },
+      {
+        "clause_id": null,
+        "clause_quote": "Please keep in mind that the countries or territories to which your information is transferred may have different privacy laws and protections than what you have in your home country or territory.",
+        "category": "storage",
+        "risk": "high",
+        "explanation": "Under the EU GDPR, transfers to third countries must ensure that the high level of protection guaranteed to natural persons is not undermined.",
+        "law_ref": "GDPR-44"
+      }
+    ],
+    "contradictions": [],
+    "checklist": [
+      {
+        "priority": 1,
+        "item": "Check your privacy settings to manage who can see your phone number, profile photo, and last seen info.",
+        "clause_quote": "Your phone number, profile name and photo, \"about\" information, last seen information, and message receipts are available to anyone who uses our Services, although you can configure your Services settings to manage certain information available to other users, including businesses, with whom you communicate."
+      },
+      {
+        "priority": 2,
+        "item": "Use the in-app delete account feature if you want to stop using the service, rather than just deleting the app from your device.",
+        "clause_quote": "Be mindful that if you only delete WhatsApp from your device without using our in-app delete my account feature, your information will be stored with us for a longer period."
+      },
+      {
+        "priority": 3,
+        "item": "Be aware that other users can store and reshare your messages and phone number with others.",
+        "clause_quote": "Users, including businesses, with whom you communicate can store or reshare your information (including your phone number or messages) with others on and off our Services."
+      },
+      {
+        "priority": 4,
+        "item": "Ask the company how long your data is kept since storage periods are decided case-by-case.",
+        "clause_quote": "The storage periods are determined on a case-by-case basis that depends on factors like the nature of the information, why it is collected and processed, relevant legal or operational retention needs, and legal obligations."
+      },
+      {
+        "priority": 5,
+        "item": "Review how you use contact upload features, as address book numbers are shared with the service.",
+        "clause_quote": "You can use the contact upload feature and provide us, if permitted by applicable laws, with the phone numbers in your address book on a regular basis, including those of users of our Services and your other contacts."
+      },
+      {
+        "priority": 6,
+        "item": "Understand that your information is transferred and stored globally, including in countries with different privacy laws.",
+        "clause_quote": "Please keep in mind that the countries or territories to which your information is transferred may have different privacy laws and protections than what you have in your home country or territory."
+      },
+      {
+        "priority": 7,
+        "item": "Check which third-party services and other company products are linked to your account.",
+        "clause_quote": "If you interact with a third-party service or another Meta Company Product linked through our Services, such as when you use the in-app player to play content from a third-party platform, information about you, like your IP address and the fact that you are a WhatsApp user, may be provided to such third party or Meta Company Product."
+      }
+    ]
+  },
+  "statements": [
+    {
+      "quote": "WhatsApp must receive or collect some information to operate, provide, improve, understand, customize, support, and market our Services, including when you install, access, or use our Services.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We require certain information to deliver our Services and without this we will not be able to provide our Services to you.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "For example, you must provide your mobile phone number to create an account to use our Services.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "Our Services have optional features which, if used by you, require us to collect additional information to provide such features.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "You will be notified of such collection, as appropriate.",
+      "category": "user_rights",
+      "risk": "med"
+    },
+    {
+      "quote": "If you choose not to provide the information needed to use a feature, you will be unable to use the feature.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "For example, you cannot share your location with your contacts if you do not permit us to collect your location data from your device.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "Permissions can be managed through your Settings menu on both Android and iOS devices.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You must provide your mobile phone number and basic information (including a profile name of your choice) to create a WhatsApp account.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "If you don't provide us with this information, you will not be able to create an account to use our Services.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You can add other information to your account, such as a profile picture and \"about\" information.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We do not retain your messages in the ordinary course of providing our Services to you.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "Instead, your messages are stored on your device and not typically stored on our servers.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "Once your messages are delivered, they are deleted from our servers.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "The following scenarios describe circumstances where we may store your messages in the course of delivering them:",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "we keep it in encrypted form on our servers for up to 30 days as we try to deliver it.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "If a message is still undelivered after 30 days, we delete it.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "we store that media temporarily in encrypted form on our servers to aid in more efficient delivery of additional forwards.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "We offer end-to-end encryption for our Services.",
+      "category": "security",
+      "risk": "low"
+    },
+    {
+      "quote": "End-to-end encryption means that your messages are encrypted to protect against us and third parties from reading them.",
+      "category": "security",
+      "risk": "low"
+    },
+    {
+      "quote": "You can use the contact upload feature and provide us, if permitted by applicable laws, with the phone numbers in your address book on a regular basis, including those of users of our Services and your other contacts.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "If any of your contacts aren't yet using our Services, we'll manage this information for you in a way that ensures those contacts cannot be identified by us.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "You can create, join, or get added to groups and broadcast lists, and such groups and lists get associated with your account information.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "You give your groups a name.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "You can provide a group profile picture or description.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "You may provide us your status if you choose to include one on your account.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "If you use our payments services, or use our Services meant for purchases or other financial transactions, we process additional information about you, including payment account and transaction information.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "Payment account and transaction information includes information needed to complete the transaction",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "If you use our payments services available in your country or territory, our privacy practices are described in the applicable payments privacy policy.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "When you contact us for customer support or otherwise communicate with us, you may provide us with information related to your use of our Services, including copies of your messages, any other information you deem helpful, and how to contact you (e.g., an email address).",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "For example, you may send us an email with information relating to app performance or other issues.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We collect information about your activity on our Services, like service-related, diagnostic, and performance information.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "This includes information about your activity (including how you use our Services, your Services settings, how you",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "using our Services (including when you interact with a business), and the time, frequency, and duration of your activities and interactions), log files, and diagnostic, crash, website, and performance logs and reports.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "This also includes information about when you registered to use our Services; the features you use like our messaging, calling, Status, groups (including group name, group picture, group description), payments or business features; profile photo, \"about\" information; whether you are online, when you last used our Services (your \"last seen\"); and when you last updated your \"about\" information.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We collect device and connection-specific information when you install, access, or use our Services.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "This includes information such as hardware model, operating system information, battery level, signal strength, app version, browser information, mobile network, connection information (including phone number, mobile operator or ISP), language and time zone, IP address, device operations information, and identifiers (including identifiers unique to",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "associated with the same device or account).",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We collect and use precise location information from your device with your permission when you choose to use",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": ", like when you decide to share your location with your contacts or view locations nearby or locations others have shared with you.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "There are certain settings relating to location-related information which you can find in your device settings or the in-app settings, such as location sharing.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Even if you do not use our location-related features, we use IP addresses and other information like phone number area codes to estimate your general location (e.g., city and country).",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We also use your location information for diagnostics and troubleshooting purposes.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "This includes information about your activity (including how you use our Services, your Services settings, how you interact with others using our Services (including when you interact with a business), and the time, frequency, and duration of your activities and interactions), log files, and diagnostic, crash, website, and performance logs and reports.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "This includes information such as hardware model, operating system information, battery level, signal strength, app version, browser information, mobile network, connection information (including phone number, mobile operator or ISP), language and time zone, IP address, device operations information, and identifiers (including identifiers unique to Meta Company Products associated with the same device or account).",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We collect and use precise location information from your device with your permission when you choose to use location-related features, like when you decide to share your location with your contacts or view locations nearby or locations others have shared with you.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "We use cookies to operate and provide our Services, including to provide our Services that are web-based, improve your experiences, understand how our Services are being used, and customize them.",
+      "category": "collection",
+      "risk": "med"
+    },
+    {
+      "quote": "For example, we use cookies to provide our Services for web and desktop and other web-based services.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "We may also use cookies to understand which of our Help Center articles are most popular and to show you relevant content related to our Services.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "Additionally, we may use cookies to remember your choices, like your language preferences, to provide a safer experience, and otherwise to customize our Services for you.",
+      "category": "collection",
+      "risk": "low"
+    },
+    {
+      "quote": "You share your information as you use and communicate through our Services, and we share your information to help us operate, provide, improve, understand, customize, support, and market our Services.",
+      "category": "sharing",
+      "risk": "high"
+    },
+    {
+      "quote": "You share your information (including messages) as you use and communicate through our Services.",
+      "category": "sharing",
+      "risk": "med"
+    },
+    {
+      "quote": "Your phone number, profile name and photo, \"about\" information, last seen information, and message receipts are available to anyone who uses our Services, although you can configure your Services settings to manage certain information available to other users, including businesses, with whom you communicate.",
+      "category": "sharing",
+      "risk": "high"
+    },
+    {
+      "quote": "Users, including businesses, with whom you communicate can store or reshare your information (including your phone number or messages) with others on and off our Services.",
+      "category": "sharing",
+      "risk": "high"
+    },
+    {
+      "quote": "You can use your Services settings and the \"block\" feature in our Services to manage who you communicate with on our Services and certain information you share.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "We offer specific services to businesses such as providing them with metrics regarding their use of our Services.",
+      "category": "sharing",
+      "risk": "low"
+    },
+    {
+      "quote": "We work with third-party service providers and other Meta Companies to help us operate, provide, improve, understand, customize, support, and market our Services.",
+      "category": "sharing",
+      "risk": "med"
+    },
+    {
+      "quote": "When we share information with third-party service providers and other Meta Companies in this capacity, we require them to use your information on our behalf in accordance with our instructions and terms.",
+      "category": "sharing",
+      "risk": "low"
+    },
+    {
+      "quote": "When you or others use third-party services or other Meta Company Products that are integrated with our Services, those third-party services may receive information about what you or others share with them.",
+      "category": "sharing",
+      "risk": "med"
+    },
+    {
+      "quote": "If you interact with a third-party service or another Meta Company Product linked through our Services, such as when you use the in-app player to play content from a third-party platform, information about you, like your IP address and the fact that you are a WhatsApp user, may be provided to such third party or Meta Company Product.",
+      "category": "sharing",
+      "risk": "med"
+    },
+    {
+      "quote": "Please note that when you use third-party services or other Meta Company Products, their own terms and privacy policies will govern your use of those services and products.",
+      "category": "sharing",
+      "risk": "med"
+    },
+    {
+      "quote": "You can access or port your information using our in-app Request Account Info feature (available under Settings > Account).",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "We store information for as long as necessary for the purposes identified in this Privacy Policy, including to provide our Services or for other legitimate purposes, such as complying with legal obligations, enforcing and preventing violations of our Terms, or protecting or defending our rights, property, and users.",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "The storage periods are determined on a case-by-case basis that depends on factors like the nature of the information, why it is collected and processed, relevant legal or operational retention needs, and legal obligations.",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "You can change your Services settings to manage certain information available to other users.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You can manage your contacts, groups, and broadcast lists, or use our \"block\" feature to manage the users with whom you communicate.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "If you change your mobile phone number, you must update it using our in-app change number feature and transfer your account to your new mobile phone number.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You can also change your profile name, profile picture, and \"about\" information at any time.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "You can delete your WhatsApp account at any time (including if you want to revoke your consent to our use of your information pursuant to applicable law) using our in-app delete my account feature.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "When you delete your WhatsApp account, your undelivered messages are deleted from our servers as well as any of your other information we no longer need to operate and provide our Services.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "Deleting your account will, for example, delete your account info and profile photo, delete you from all WhatsApp groups, and delete your WhatsApp message history.",
+      "category": "user_rights",
+      "risk": "low"
+    },
+    {
+      "quote": "Be mindful that if you only delete WhatsApp from your device without using our in-app delete my account feature, your information will be stored with us for a longer period.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "Please remember that when you delete your account, it does not affect your information related to the groups you created or the information other users have relating to you, such as their copy of the messages you sent them.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "WhatsApp shares information globally, both internally within the Meta Companies and externally with our partners and service providers, and with those with whom you communicate around the world, in accordance with this Privacy Policy.",
+      "category": "sharing",
+      "risk": "high"
+    },
+    {
+      "quote": "Your information may, for example, be transferred or transmitted to, or stored and processed in, the United States; countries or territories where the Meta Companies' affiliates and partners, or our service providers are located; or any other country or territory globally where our Services are provided outside of where you live for the purposes as described in this Privacy Policy.",
+      "category": "storage",
+      "risk": "high"
+    },
+    {
+      "quote": "WhatsApp uses Meta's global infrastructure and data centers, including in the United States.",
+      "category": "storage",
+      "risk": "low"
+    },
+    {
+      "quote": "These transfers are necessary to provide the global Services set forth in our Terms.",
+      "category": "storage",
+      "risk": "med"
+    },
+    {
+      "quote": "Please keep in mind that the countries or territories to which your information is transferred may have different privacy laws and protections than what you have in your home country or territory.",
+      "category": "storage",
+      "risk": "high"
+    }
+  ],
+  "grounding": [
+    {
+      "statement": 0,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "This statement broadly collects personal data for multiple general purposes without clarity, whereas GDPR Article 13(1) requires specific purposes and legal bases to be provided at collection.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-4",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 1,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-5(1)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 2,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-7(g)",
+        "DPDP-7(h)"
+      ]
+    },
+    {
+      "statement": 3,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(2)",
+        "DPDP-7(g)",
+        "DPDP-7(h)"
+      ]
+    },
+    {
+      "statement": 4,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "Conditioning notice on what is deemed 'appropriate' is vague and undermines the requirement under GDPR Article 13(1) to provide complete and clear information at the time of collection.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-5(1)",
+        "DPDP-5(2)"
+      ]
+    },
+    {
+      "statement": 5,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(2)",
+        "DPDP-6(1)",
+        "DPDP-6(5)"
+      ]
+    },
+    {
+      "statement": 6,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-6(1)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 7,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(7)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-6(7)",
+        "GDPR-15(1)",
+        "GDPR-32(4)",
+        "DPDP-6(4)"
+      ]
+    },
+    {
+      "statement": 8,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-4",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-6(1)",
+        "DPDP-4"
+      ]
+    },
+    {
+      "statement": 9,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-7(a)",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 10,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-11",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-15(1)",
+        "DPDP-11",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 11,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(7)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-8(7)",
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 12,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-32(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(2)",
+        "GDPR-15(1)",
+        "DPDP-7(a)",
+        "DPDP-6(6)"
+      ]
+    },
+    {
+      "statement": 13,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-15(1)",
+        "DPDP-8(7)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 14,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-15(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-7(a)",
+        "DPDP-7(d)"
+      ]
+    },
+    {
+      "statement": 15,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-32(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(1)",
+        "GDPR-13(2)",
+        "DPDP-8(7)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 16,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-8(7)",
+        "DPDP-8(8)"
+      ]
+    },
+    {
+      "statement": 17,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-7(a)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-17(2)",
+        "DPDP-7(a)",
+        "DPDP-6(5)"
+      ]
+    },
+    {
+      "statement": 18,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(5)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(1)",
+        "GDPR-32(2)",
+        "DPDP-7(h)",
+        "DPDP-8(5)"
+      ]
+    },
+    {
+      "statement": 19,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(5)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(2)",
+        "GDPR-32(1)",
+        "DPDP-8(5)",
+        "DPDP-6(6)"
+      ]
+    },
+    {
+      "statement": 20,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "Under the EU GDPR, data collection must be transparent and limited to necessary purposes as required by GDPR Article 13. Uploading entire address books impacts individuals who may not have given consent.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-6(1)",
+        "DPDP-8(9)"
+      ]
+    },
+    {
+      "statement": 21,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-8(9)",
+        "DPDP-8(11)"
+      ]
+    },
+    {
+      "statement": 22,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-13(1)",
+        "DPDP-7(a)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 23,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-5(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-14",
+        "DPDP-5(1)"
+      ]
+    },
+    {
+      "statement": 24,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-15(1)",
+        "DPDP-6(3)",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 25,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(4)",
+        "GDPR-13(1)",
+        "DPDP-8(9)",
+        "DPDP-8(11)"
+      ]
+    },
+    {
+      "statement": 26,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(2)",
+        "DPDP-7(h)",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 27,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-13(1)",
+        "DPDP-7(a)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 28,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "DPDP-7(e)",
+        "GDPR-44",
+        "DPDP-16"
+      ]
+    },
+    {
+      "statement": 29,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-13(1)",
+        "DPDP-6(3)",
+        "DPDP-8(9)"
+      ]
+    },
+    {
+      "statement": 30,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-13",
+        "DPDP-8(9)"
+      ]
+    },
+    {
+      "statement": 31,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-7(g)",
+        "DPDP-7(i)"
+      ]
+    },
+    {
+      "statement": 32,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-11",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 33,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-15(1)",
+        "DPDP-7(g)",
+        "DPDP-7(h)"
+      ]
+    },
+    {
+      "statement": 34,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-15(1)",
+        "DPDP-11",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 35,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-7(h)",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 36,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-6(3)",
+        "DPDP-7(h)"
+      ]
+    },
+    {
+      "statement": 37,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-6(4)",
+        "DPDP-7(b)",
+        "GDPR-15(4)",
+        "DPDP-6(1)"
+      ]
+    },
+    {
+      "statement": 38,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-7(a)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-7(h)",
+        "GDPR-13(3)",
+        "GDPR-13(2)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 39,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-7(a)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(1)",
+        "DPDP-7(a)",
+        "DPDP-6(1)"
+      ]
+    },
+    {
+      "statement": 40,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-11",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-15(1)",
+        "DPDP-7(i)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 41,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-6(4)",
+        "GDPR-13(2)",
+        "DPDP-7(h)",
+        "DPDP-7(e)"
+      ]
+    },
+    {
+      "statement": 42,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-7(h)",
+        "GDPR-13(3)",
+        "GDPR-13(1)",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 43,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-15(1)",
+        "DPDP-11",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 44,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-6(3)",
+        "DPDP-7(h)"
+      ]
+    },
+    {
+      "statement": 45,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(2)",
+        "DPDP-7(a)",
+        "DPDP-6(1)"
+      ]
+    },
+    {
+      "statement": 46,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-13(1)",
+        "DPDP-7(g)",
+        "DPDP-7(h)"
+      ]
+    },
+    {
+      "statement": 47,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-7(g)",
+        "GDPR-6(4)",
+        "GDPR-13(3)",
+        "DPDP-7(b)"
+      ]
+    },
+    {
+      "statement": 48,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-13(1)",
+        "DPDP-7(h)",
+        "DPDP-7(g)"
+      ]
+    },
+    {
+      "statement": 49,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(2)",
+        "GDPR-13(3)",
+        "DPDP-5(3)",
+        "DPDP-6(3)"
+      ]
+    },
+    {
+      "statement": 50,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "Sharing information to market services broadens data use beyond what GDPR Article 13 requires to be clearly specified to the user.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-13(3)",
+        "DPDP-7(a)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 51,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "DPDP-7(a)",
+        "GDPR-13(1)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 52,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-15(1)",
+      "explanation": "Making profile details and message receipts available to anyone on the services impacts transparency regarding recipients under GDPR Article 15.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-13(2)",
+        "DPDP-8(9)",
+        "DPDP-7(a)"
+      ]
+    },
+    {
+      "statement": 53,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-13(3)",
+      "explanation": "Allowing other users to store and reshare your messages without clear limits affects your control over further processing under GDPR Article 13.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-32(2)",
+        "DPDP-7(a)",
+        "DPDP-6(3)"
+      ]
+    },
+    {
+      "statement": 54,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-11",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(2)",
+        "GDPR-15(1)",
+        "DPDP-6(3)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 55,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "DPDP-8(9)",
+        "DPDP-8(2)",
+        "GDPR-15(1)",
+        "GDPR-6(1)"
+      ]
+    },
+    {
+      "statement": 56,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-13(1)",
+      "explanation": "Sharing data with broad categories of third parties and other companies without fully naming them makes it difficult to know how data is used, contrary to the transparency requirements of GDPR Article 13(1).",
+      "retrieved": [
+        "DPDP-8(2)",
+        "GDPR-13(3)",
+        "DPDP-8(3)",
+        "GDPR-13(1)"
+      ]
+    },
+    {
+      "statement": 57,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(2)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-32(4)",
+        "DPDP-8(3)",
+        "GDPR-44",
+        "DPDP-8(2)"
+      ]
+    },
+    {
+      "statement": 58,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "DPDP-11",
+      "explanation": "Sharing data with third-party services and other integrated products can lead to open-ended data flows where recipients and purposes are insufficiently defined, contrary to DPDP Section 11.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(2)",
+        "DPDP-8(3)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 59,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-15(1)",
+      "explanation": "Providing user data to third-party platforms and other company products during interactions lacks specific recipient identification, raising transparency concerns under GDPR Article 15(1).",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-15(1)",
+        "DPDP-7(e)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 60,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-44",
+        "DPDP-8(3)",
+        "DPDP-7(e)"
+      ]
+    },
+    {
+      "statement": 61,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-15(1)",
+        "GDPR-15(3)",
+        "DPDP-11",
+        "DPDP-6(3)"
+      ]
+    },
+    {
+      "statement": 62,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-5(1)",
+      "explanation": "This statement keeps personal data for as long as necessary for broad or undefined purposes, impacting the principle under GDPR Article 5(1) that data identification should not be kept longer than necessary.",
+      "retrieved": [
+        "GDPR-5(1)",
+        "GDPR-17(3)",
+        "DPDP-7(d)",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 63,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-5(1)",
+      "explanation": "Determining storage periods on a case-by-case basis without fixed retention schedules can make storage limitation unclear, contrary to GDPR Article 5(1).",
+      "retrieved": [
+        "GDPR-5(1)",
+        "GDPR-13(2)",
+        "DPDP-8(7)",
+        "DPDP-8(8)"
+      ]
+    },
+    {
+      "statement": 64,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(2)",
+        "GDPR-15(1)",
+        "DPDP-11",
+        "DPDP-8(9)"
+      ]
+    },
+    {
+      "statement": 65,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "no_provision_found",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(1)",
+        "GDPR-15(1)",
+        "DPDP-6(3)",
+        "DPDP-8(9)"
+      ]
+    },
+    {
+      "statement": 66,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-6(4)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-32(2)",
+        "DPDP-6(6)",
+        "DPDP-6(4)"
+      ]
+    },
+    {
+      "statement": 67,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-12",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-13(3)",
+        "GDPR-13(2)",
+        "DPDP-12",
+        "DPDP-6(4)"
+      ]
+    },
+    {
+      "statement": 68,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "DPDP-6(4)",
+        "GDPR-7",
+        "DPDP-12"
+      ]
+    },
+    {
+      "statement": 69,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "DPDP-8(7)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(3)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 70,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-32(2)",
+        "DPDP-12",
+        "DPDP-6(4)"
+      ]
+    },
+    {
+      "statement": 71,
+      "flag": true,
+      "risk": "med",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "The statement implies that data will be retained for an extended period simply because the app was uninstalled rather than deleted via the in-app feature, which conflicts with GDPR Article 17(1) regarding erasure when data is no longer necessary.",
+      "retrieved": [
+        "GDPR-17(1)",
+        "GDPR-17(2)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 72,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-17(1)",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-17(2)",
+        "GDPR-17(1)",
+        "DPDP-12",
+        "DPDP-8(7)"
+      ]
+    },
+    {
+      "statement": 73,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-44",
+      "explanation": "Under the EU GDPR, any transfer of personal data to a third country or international organisation must comply with strict conditions to ensure the protection level is not undermined.",
+      "retrieved": [
+        "GDPR-44",
+        "GDPR-13(1)",
+        "DPDP-8(3)",
+        "DPDP-11"
+      ]
+    },
+    {
+      "statement": 74,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-44",
+      "explanation": "Under the EU GDPR, international data transfers must comply with safeguards to ensure that the level of protection guaranteed by the regulation is not undermined.",
+      "retrieved": [
+        "GDPR-44",
+        "GDPR-15(2)",
+        "DPDP-16",
+        "DPDP-7(e)"
+      ]
+    },
+    {
+      "statement": 75,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-44",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-44",
+        "GDPR-15(2)",
+        "DPDP-16",
+        "DPDP-7(d)"
+      ]
+    },
+    {
+      "statement": 76,
+      "flag": false,
+      "risk": "low",
+      "law_ref": "GDPR-44",
+      "explanation": "No concern.",
+      "retrieved": [
+        "GDPR-44",
+        "GDPR-15(2)",
+        "DPDP-7(g)",
+        "DPDP-16"
+      ]
+    },
+    {
+      "statement": 77,
+      "flag": true,
+      "risk": "high",
+      "law_ref": "GDPR-44",
+      "explanation": "Under the EU GDPR, transfers to third countries must ensure that the high level of protection guaranteed to natural persons is not undermined.",
+      "retrieved": [
+        "GDPR-15(2)",
+        "GDPR-44",
+        "DPDP-16",
+        "DPDP-7(e)"
+      ]
+    }
+  ],
+  "stats": {
+    "extract": {
+      "windows": 7,
+      "calls": 8,
+      "tokens_in": 10270,
+      "tokens_out": 4822,
+      "extracted": 78,
+      "invalid_first": 3,
+      "retried": 1,
+      "dropped": 0
+    },
+    "ground": {
+      "statements": 78,
+      "calls": 13,
+      "tokens_in": 73139,
+      "tokens_out": 4758,
+      "flagged": 15,
+      "ungrounded": 0,
+      "cite_invalid_first": 0,
+      "cite_dropped": 0,
+      "missing": 0
+    },
+    "contradictions": {
+      "groups": 6,
+      "calls": 6,
+      "tokens_in": 7052,
+      "tokens_out": 128,
+      "proposed": 1,
+      "confirmed": 0
+    },
+    "summary": {
+      "calls": 1,
+      "tokens_in": 1787,
+      "tokens_out": 468,
+      "findings": 15,
+      "summary_words": 105,
+      "checklist_dropped": 0
+    }
+  }
+}

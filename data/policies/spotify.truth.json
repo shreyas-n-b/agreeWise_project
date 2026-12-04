@@ -1,0 +1,68 @@
+{
+  "policy": "spotify",
+  "issues": [
+    {
+      "id": "S1",
+      "type": "flag",
+      "category": "storage",
+      "quote": "This includes processing of your data in countries whose data protection laws are not considered to be as strong as EU/EEA laws or the laws which apply where you live.",
+      "note": "Data is processed in countries with weaker protection than the user's home law."
+    },
+    {
+      "id": "S2",
+      "type": "flag",
+      "category": "storage",
+      "quote": "We also keep streaming history for the life of an account, for example, to provide retrospective playlists that users enjoy and personalised recommendations that take listening habits into account (for example, Your Time Capsule or Your Summer Rewind).",
+      "note": "Streaming history is kept for as long as the account exists, with no fixed limit."
+    },
+    {
+      "id": "S3",
+      "type": "flag",
+      "category": "storage",
+      "quote": "After your account is deleted, we keep some data for a longer time period but for very limited purposes.",
+      "note": "Some data survives account deletion; the period is not stated."
+    },
+    {
+      "id": "S4",
+      "type": "flag",
+      "category": "storage",
+      "quote": "We may also keep data that has been removed from the Spotify Service for a limited period of time.",
+      "note": "Removed content is still kept for an unspecified 'limited period'."
+    },
+    {
+      "id": "S5",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "Some rights only apply when Spotify uses a certain 'legal basis' to process your data.",
+      "note": "Rights are conditional on the legal basis chosen by the company."
+    },
+    {
+      "id": "S6",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "Spotify's interest in using the data overrides your interest in having it deleted.",
+      "note": "Erasure can be refused when the company judges its own interest to be stronger."
+    },
+    {
+      "id": "S7",
+      "type": "flag",
+      "category": "sharing",
+      "quote": "When this sharing occurs, the third party service may store a copy of it to support their features.",
+      "note": "Once shared to third-party platforms, a copy may be stored outside Spotify's control."
+    },
+    {
+      "id": "S8",
+      "type": "flag",
+      "category": "sharing",
+      "quote": "In some cases, we may use a third party application to help you verify your address, such as Google Maps.",
+      "note": "Address data may be passed to a third-party service."
+    },
+    {
+      "id": "S9",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "The Spotify Service (outside of Managed Accounts or Spotify Kids) that is tied to this privacy policy has a minimum age limit in each country or region (the \"Age Limit\").",
+      "note": "The minimum age is never stated; the user cannot tell from the policy who may use the service."
+    }
+  ]
+}

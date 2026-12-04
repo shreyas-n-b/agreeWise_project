@@ -1,0 +1,54 @@
+{
+  "policy": "synthetic_acmefit",
+  "issues": [
+    {
+      "id": "I1",
+      "type": "flag",
+      "category": "sharing",
+      "quote": "In addition, we may share your personal data with selected partners for business purposes.",
+      "note": "Vague third-party sharing with unnamed selected partners and unspecified business purposes."
+    },
+    {
+      "id": "I2",
+      "type": "contradiction",
+      "quote": "AcmeFit never sells your personal data to third parties.",
+      "quote_b": "However, AcmeFit receives payment from advertising partners in return for access to user-level data, including fitness interests and device identifiers, to support targeted promotions.",
+      "note": "Claims AcmeFit never sells personal data while stating it receives payment for granting ad partners access to user-level data."
+    },
+    {
+      "id": "I3",
+      "type": "contradiction",
+      "quote": "If you close your account through the app settings, your personal data is permanently deleted within 30 days of account deletion.",
+      "quote_b": "Nevertheless, your activity data is kept indefinitely for analytics even after account deletion to improve our internal trend models.",
+      "note": "Promises permanent deletion within 30 days of account deletion while keeping activity data indefinitely after deletion."
+    },
+    {
+      "id": "I4",
+      "type": "flag",
+      "category": "collection",
+      "quote": "The AcmeFit service is strictly for users aged 13 and above, and we do not knowingly collect personal data from children under 13.",
+      "note": "Uses age 13 threshold without verifiable parental consent for minors under 18 as required under DPDP Act 2023 Section 9 (and ignores GDPR Article 8 age rules)."
+    },
+    {
+      "id": "I5",
+      "type": "flag",
+      "category": "user_rights",
+      "quote": "Users may also contact us to request access to their personal data, and we respond to such requests at our sole discretion.",
+      "note": "Makes access discretionary and omits rights to correction, erasure, and grievance redressal."
+    },
+    {
+      "id": "I6",
+      "type": "flag",
+      "category": "security",
+      "quote": "However, AcmeFit does not notify users of data breaches unless its enterprise contracts specifically require such notification.",
+      "note": "Refuses breach notification to users unless contractually required, conflicting with mandatory breach notification duties."
+    },
+    {
+      "id": "I7",
+      "type": "flag",
+      "category": "storage",
+      "quote": "Your personal data may be stored and processed on servers located in any country around the world.",
+      "note": "Allows unrestricted global data storage without mentioning any cross-border transfer safeguards."
+    }
+  ]
+}

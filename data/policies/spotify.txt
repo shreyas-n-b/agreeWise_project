@@ -1,0 +1,463 @@
+Spotify Privacy Policy — selected verbatim excerpt
+Source: https://www.spotify.com/in-en/legal/privacy-policy/
+Retrieved: 2026-11-26
+Word count (excerpt): 2406
+========================================================================
+
+2. Your personal data rights and controls
+
+Many privacy laws give rights to individuals over their personal data. These laws include the General Data Protection Regulation, or
+
+'GDPR'
+
+.
+
+Some rights only apply when Spotify uses a certain 'legal basis' to process your data. We explain each legal basis, and when Spotify uses each one, in
+
+Section 4 'Our purpose for using your personal data'
+
+.
+
+The table below explains:
+
+your rights
+
+circumstances when they apply (such as the legal basis required)
+
+how to use them
+
+You can also watch our video about
+
+Your Privacy Controls
+
+.
+
+It’s your right to...
+
+How?
+
+Be informed
+
+Be informed of the personal data we process about you and how we process it.
+
+We inform you:
+
+through this Policy
+
+through information provided to you as you use the Spotify Service
+
+by answering your specific questions and requests when you
+
+contact us
+
+Access
+
+Request access to the personal data we process about you.
+
+To request a copy of your personal data from Spotify, either:
+
+use the “Download your data” tool on your
+
+Account Privacy
+
+page, or
+
+contact us
+
+When you download your data you will receive the information about your data that Spotify has to provide under Article 15 of the GDPR. If you would like more details about how we process your personal data, you can
+
+contact us
+
+.
+
+Rectification
+
+Request that we amend or update your personal data where it’s inaccurate or incomplete.
+
+You can edit your User Data under ‘Edit profile’ in your account or by
+
+contacting us
+
+.
+
+Erasure
+
+Request that we erase certain of your personal data.
+
+For example, you can ask us to erase personal data:
+
+that we no longer need for the purpose it was collected for
+
+that we process based on the
+
+legal basis
+
+of consent, and you withdraw your consent
+
+when you object (see section ‘Object’ below) and
+
+you make a justified objection, or
+
+you object to direct marketing
+
+There are situations where Spotify is unable to delete your data, for example when:
+
+it’s still necessary to process the data for the purpose we collected it for
+
+Spotify’s interest in using the data overrides your interest in having it deleted. For example, where we need the data to protect our services from fraud
+
+Spotify has a legal obligation to keep the data, or
+
+Spotify needs the data to establish, exercise or defend legal claims. For example, if there’s an unresolved issue relating to your account
+
+There are several ways you can erase personal data from Spotify:
+
+to remove audio content you have saved, select the relevant content and choose to remove it. For example, you can remove a track from your playlist or remove an artist you’ve saved to your library
+
+to request erasure of your account data from Spotify, follow the steps on our
+
+support page
+
+. This data includes your User Data, Usage Data and other data listed in
+
+Section 3 ‘Personal data we collect about you’
+
+for any other deletion requests, you can
+
+contact us
+
+Restriction
+
+Request that we stop processing all or some of your personal data.
+
+You can do this if:
+
+your personal data is inaccurate
+
+our processing is unlawful
+
+we do not need your information for a specific purpose, or
+
+you object to our processing and we are assessing your objection request. See section ‘Object’ below
+
+You can request that we stop this processing temporarily or permanently.
+
+You can exercise your right to restriction by
+
+contacting us
+
+.
+
+Object
+
+Object to us processing your personal data.
+
+You can do this if:
+
+Spotify is processing your personal data on the legal basis of legitimate interests, or
+
+Spotify is processing your personal data for tailored advertising
+
+To exercise your right to object, you can:
+
+use controls on the Spotify Service to switch off or adjust some features which process your personal data. See the end of this section on how you can control tailored advertising
+
+contact us
+
+Data portability
+
+3. Personal data we collect about you
+
+These tables set out the categories of personal data we collect from you. You can also watch our video about
+
+Personal Data at Spotify
+
+.
+
+Collected when you sign up for the Spotify Service
+
+or when you update your account
+
+Category
+
+Description
+
+User Data
+
+Personal data that we need to create your Spotify account and that enables you to use the Spotify Service.
+
+The type of data collected and used depends on the type of Service Option you have. It also depends on how you create your account, the country you are in, and if you use third party services to sign in. This may include your:
+
+display name
+
+email address
+
+password
+
+phone number
+
+date of birth
+
+gender
+
+street address (see further details below)
+
+country
+
+university/college (for Spotify Premium Student)
+
+estimated or confirmed age from an Age Check by a third party provider
+
+We receive this data from you e.g. from the sign up form or account page.
+
+We also collect some of this data from your device e.g. country or region. For more information about how we collect and use this data, see ‘Your general (non-precise) location’ in the Usage Data category.
+
+Street Address Data
+
+We may ask for and process your street address for the following reasons:
+
+to check eligibility for a Service Option
+
+to deliver notices which are required by law
+
+to deliver support options
+
+for billing and tax administration
+
+to deliver physical goods or gifts which you have purchased or requested
+
+In some cases, we may use a third party application to help you verify your address, such as Google Maps.
+
+Collected through your use of the Spotify Service
+
+Categories
+
+Description
+
+Usage Data
+
+Personal data collected and processed about you when you’re accessing or using the Spotify Service.
+
+This includes information such as:
+
+Information about how you use Spotify
+
+Examples:
+
+information about your Spotify Service Option
+
+your actions with the Spotify Service (including date and time), such as:
+
+search queries
+
+streaming history
+
+playlists you create
+
+your library
+
+browsing history
+
+account settings
+
+interactions with other Spotify users
+
+prompts in AI powered features
+
+transcripts
+
+engagement with ads
+
+your use of third party services, devices and applications in connection with the Spotify Service
+
+inferences (i.e., our understanding) of your age, interests and preferences based on your usage of the Spotify Service
+
+content you provide when participating in Spotify promotions, such as contests or sweepstakes
+
+content you post to any part of the Spotify Service. For example: images, audio, text, titles, descriptions, communications, and other types of content
+
+5. Sharing your personal data
+
+This section sets out who receives personal data which is collected or generated through your use of the Spotify Service.
+
+**Information available to other Spotify users
+
+**
+
+The following personal data is available to other Spotify users:
+
+your profile name
+
+your profile photo, if you choose to upload one
+
+your public playlists, and any associated titles, descriptions and images
+
+other content you post on the Spotify Service, and any associated titles, descriptions and images
+
+the number of people who you follow and the number of people who follow you on the Spotify Service (the profiles of those people may be visible depending on your settings)
+
+You or another user can share certain information on third party services, like social media or messaging platforms. This includes:
+
+your profile
+
+any content you post on Spotify and details about that content
+
+your playlists and any associated titles, descriptions and images
+
+When this sharing occurs, the third party service may store a copy of it to support their features.
+
+Personal data you may choose to share
+
+We will only share the following personal data with those outlined in the table below:
+
+where you have chosen to use a Spotify Service feature, or a third party application, service or device, and we need to share personal data to enable this, or
+
+if you otherwise grant us your permission to share the personal data. For example, you can do it by selecting the appropriate setting in the Spotify Service or by giving your consent
+
+Categories of recipients
+
+Categories of data you can choose to share
+
+Reason for sharing
+
+Third party applications, services and devices you connect to your Spotify account
+
+User Data
+
+Usage Data
+
+To connect your Spotify account, or so that you can use the Spotify Service in connection with third party applications, services or devices.
+
+Examples of such third party applications, services and devices include:
+
+social media applications
+
+speaker devices
+
+televisions
+
+automotive platforms
+
+voice assistants
+
+You can see and remove many third party connections under ‘
+
+Apps
+
+’ in your account.
+
+Support community
+
+User Data
+
+To enable you to use the
+
+Spotify Support Community service
+
+.
+
+When you register for an account on the Spotify Support Community, we’ll ask you to create a profile name. This will be publicly displayed to anyone who uses the Spotify Support Community. We’ll also display any questions or comments you post.
+
+Other Spotify users
+
+User Data
+
+Usage Data
+
+Message Data
+
+To share information about your use of the Spotify Service with other Spotify users. These could include your followers on Spotify.
+
+For example, under ‘Social’ settings you can choose to share your recently played artists and your playlists on your profile. You can also choose to create or join a shared playlist with other users. Shared playlists give you social recommendations based on your listening activity.
+
+6. Data retention
+
+We keep your personal data only as long as necessary to provide you with the Spotify Service and for Spotify's legitimate and essential business purposes, such as:
+
+maintaining the performance of the Spotify Service
+
+making data-driven business decisions about new features and offerings
+
+complying with our legal obligations
+
+resolving disputes
+
+Here are some of the categories of our retention periods, and the criteria we use to determine them:
+
+**Data retained until you remove it
+
+**It's your right to request that we delete certain of your personal data. See the section on 'Erasure' in
+
+Section 2 'Your personal data rights and controls'
+
+for more information, and the circumstances in which we can act on your request.
+
+You can also delete certain personal data directly from the Spotify Service: for example, you can edit or delete your profile picture. Where users are able to see and update the personal data themselves, we keep the information for as long as the user chooses unless one of the limited purposes described below applies.
+
+**Data that expires after a specific period of time
+
+**Subject to other applicable retention rules listed in this Section 6, we have set certain retention periods so that data expires after a specific period of time. For example, personal data you may input as part of search queries is deleted after 90 days.
+
+**Data retained until your Spotify account is deleted
+
+**We keep some data until your Spotify account is deleted. Examples of this include your Spotify username and profile information. We also keep streaming history for the life of an account, for example, to provide retrospective playlists that users enjoy and personalised recommendations that take listening habits into account (for example, Your Time Capsule or Your Summer Rewind). When your Spotify account is deleted, this category of your data is deleted or de-identified.
+
+**Data retained for extended time periods for limited purposes
+
+**After your account is deleted, we keep some data for a longer time period but for very limited purposes. For example, we may be subject to legal or contractual obligations that require this. These may include mandatory data retention laws, government orders to preserve data relevant to an investigation, or data kept for the purposes of litigation. We may also keep data that has been removed from the Spotify Service for a limited period of time. This could be:
+
+to help ensure user safety, or
+
+to protect against harmful content on our platform.
+
+**Age Check Data **is deleted immediately after your Age Check is complete.
+
+7. Transfer to other countries
+
+Because of the global nature of our business, Spotify shares your personal data internationally with the categories of recipients listed in Section 5 above. This includes processing of your data in countries whose data protection laws are not considered to be as strong as EU/EEA laws or the laws which apply where you live. For example, they may not give you the same rights over your data.
+
+Transfers of personal data to countries listed
+
+are based on
+
+Adequacy Decisions
+
+. This means that these countries have adequate laws to protect personal data as determined by the European Commission.
+
+Transfers of personal data to
+
+other
+
+countries outside of the EU/EEA are protected by
+
+Standard Contractual Clauses
+
+('SCCs') as the appropriate safeguard. These clauses require the third party to protect your data and to provide you with EU-level rights and protections. You can exercise your rights under the Standard Contractual Clauses by contacting us or the third party who processes your personal data.
+
+We also identify and use additional protections as appropriate for each data transfer including:
+
+technical protections, such as encryption and pseudonymisation
+
+transfer impact assessments
+
+policies and processes to challenge disproportionate or unlawful government authority requests
+
+9. Children
+
+Note: This Policy doesn't apply to
+
+Managed Accounts
+
+or
+
+Spotify Kids
+
+except where those respective privacy notices say so.
+
+The Spotify Service (outside of Managed Accounts or Spotify Kids) that is tied to this privacy policy has a minimum age limit in each country or region (the "Age Limit").
+
+If you're under the Age Limit, do not create or use the standard Spotify Service. Instead, we recommend asking a parent or guardian to create a Managed Account for you, where available. If you are above the Age Limit but under the age of majority in your country (a "Minor"), you may use the Spotify Service only with the consent of your parent or legal guardian.
+
+We do not knowingly collect or use personal data from children under the applicable Age Limit outside of Managed Accounts or Spotify Kids. If you are a parent or guardian and become aware that your child, who is under the applicable Age Limit, has provided personal data to Spotify in any other context, contact us. If we learn that we've collected the personal data of a child under the applicable Age Limit, we'll take reasonable steps to delete the personal data. This may require us to delete the Spotify account for that child.
+
+When using a shared device on the Spotify Service, be cautious about playing or recommending any inappropriate content to Minors.

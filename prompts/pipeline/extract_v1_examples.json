@@ -1,0 +1,23 @@
+[
+  {
+    "input": "ShopNest Privacy Notice\nWe collect your precise location from your phone even when the app is closed. We keep a record of the pages you view and the products you search for. You can withdraw your consent for location tracking in your phone settings. We use industry-standard encryption to protect data in transit.",
+    "statements": [
+      {"quote": "We collect your precise location from your phone even when the app is closed.", "category": "collection", "risk": "high"},
+      {"quote": "We keep a record of the pages you view and the products you search for.", "category": "collection", "risk": "low"},
+      {"quote": "You can withdraw your consent for location tracking in your phone settings.", "category": "user_rights", "risk": "low"},
+      {"quote": "We use industry-standard encryption to protect data in transit.", "category": "security", "risk": "low"}
+    ]
+  },
+  {
+    "input": "Changes and Contact\nClick here to read our Cookie Policy.\nWe may change this notice at any time and will not tell you when we do. Your continued use of ShopNest means you accept the changed notice. ShopNest shares aggregated sales statistics with market research firms. Questions? Write to privacy@shopnest.example.",
+    "statements": [
+      {"quote": "We may change this notice at any time and will not tell you when we do.", "category": "user_rights", "risk": "high"},
+      {"quote": "Your continued use of ShopNest means you accept the changed notice.", "category": "user_rights", "risk": "med"},
+      {"quote": "ShopNest shares aggregated sales statistics with market research firms.", "category": "sharing", "risk": "low"}
+    ]
+  },
+  {
+    "input": "Home | Help | Download the app\nShopNest is a registered trademark of ShopNest Ltd.",
+    "statements": []
+  }
+]
